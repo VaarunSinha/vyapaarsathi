@@ -255,7 +255,7 @@ evaluation/       test queries, results, experiments
 extra/            docs, app screens, story illustrations
 ```
 
-Docs: [architecture](extra/docs/architecture.md) · [search fields](extra/docs/search-fields.md) · [HSN data](extra/docs/HSN.md) · [interface](extra/docs/interface.md) · [demo](extra/docs/demo.md) · [handoff notes](HANDOFF.md)
+Docs: [architecture](extra/docs/architecture.md) · [search fields](extra/docs/search-fields.md) · [HSN data](extra/docs/HSN.md) · [interface](extra/docs/interface.md) · [demo](extra/docs/demo.md)
 
 ## 🌐 Languages tested
 
