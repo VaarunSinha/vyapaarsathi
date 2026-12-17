@@ -3,7 +3,3 @@
 __pycache__/
 *.pyc
 .DS_Store
-src/data/raw/notification.pdf
-src/data/raw/notification.txt
-# the HSN master list you download (keep it out of the repo unless you want it in)
-*.xlsx
