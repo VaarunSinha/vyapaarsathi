@@ -15,6 +15,7 @@ if not _TMP.exists() and _SEED.exists():
 param_client._cache_path = lambda: _TMP
 
 from app.search import Engine  # noqa: E402  (after the cache patch)
+from app.source import get_source  # noqa: E402
 
 ENGINE = Engine()
 
@@ -32,6 +33,9 @@ def handler(event, context):
     qs = event.get("queryStringParameters") or {}
     if path == "/api/health":
         return _resp({"ok": True, "model": ENGINE.meta["model"], "rows": ENGINE.meta["n"]})
+    if path == "/api/source":
+        src = get_source((qs.get("id") or "").strip()[:20])
+        return _resp(src, 200) if src else _resp({"error": "unknown id"}, 404)
     if path == "/api/search":
         q = (qs.get("q") or "").strip()[:200]
         price = qs.get("price")

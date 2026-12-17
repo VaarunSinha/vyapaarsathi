@@ -1,5 +1,5 @@
 // Vyapar Saathi service worker: caches the app shell only. /api calls always go to the server.
-const CACHE = "vyapar-saathi-shell-v4";
+const CACHE = "vyapar-saathi-shell-v5";
 const SHELL = [
   "/app/", "/app/manifest.json",
   "/app/icons/icon-192.png", "/app/icons/icon-512.png", "/app/icons/maskable-512.png", "/app/icons/apple-touch-icon.png",

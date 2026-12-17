@@ -160,7 +160,40 @@ main{padding:8px 18px 28px;flex:1}
 footer{padding:14px 18px 22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute)}
 footer b{color:var(--ink)}
 @media (max-width:370px){h1{font-size:30px}.num{min-width:112px}.num b{font-size:52px}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* source popup */
+.srcbtn{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;margin-top:12px;min-height:50px;padding:10px 14px;border:2px solid var(--blue);background:#fff;color:var(--blue);font:700 16px/1.25 var(--hd);text-align:left}
+.srcbtn i{font-style:normal;font-size:20px}
+.srcbtn:active{background:var(--soft)}
+.modal{position:fixed;inset:0;z-index:60;display:none;align-items:flex-end;justify-content:center;background:rgba(13,18,32,.55)}
+.modal.on{display:flex}
+.msheet{width:100%;max-width:540px;max-height:88vh;overflow:auto;background:#fff;border-top:3px solid var(--blue);padding:16px 16px 22px;animation:up .18s ease-out}
+@keyframes up{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+.mtop{display:flex;align-items:flex-start;gap:12px;justify-content:space-between}
+.mtop small{display:block;color:var(--mute);font:600 13.5px/1.35 var(--hd)}
+.mtop b{display:block;font:800 19px/1.25 var(--hd)}
+.mx{flex:none;width:46px;height:46px;border:2px solid var(--blue);background:#fff;color:var(--blue);font:700 26px/1 var(--hd)}
+.mfacts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 12px}
+.mfacts span{font:700 14px/1 var(--hd);padding:8px 10px;background:var(--soft);border:1px solid var(--line)}
+.mquote{margin:0;padding:14px 16px;background:var(--soft);border-left:5px solid var(--blue);font-size:17.5px;line-height:1.55}
+.mnote{margin:12px 0 0;font-size:14.5px;color:var(--mute)}
+.mlink{display:inline-block;margin-top:14px;font:700 15.5px/1.2 var(--hd);color:var(--blue)}
+/* bill actions */
+.bact{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.bact button{min-height:56px;padding:10px 12px;border:2px solid var(--blue);background:#fff;color:var(--blue);font:700 18px/1.2 var(--hd)}
+.bact button.pri{background:var(--blue);color:#fff}
+.bact button:active{transform:translate(2px,2px)}
+/* install prompt */
+#inst{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;justify-content:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+#inst.on{display:flex}
+#inst .ibox{width:100%;max-width:516px;background:#fff;border:2px solid var(--blue);box-shadow:6px 6px 0 #dfe5f5;padding:12px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:center;animation:up .2s ease-out}
+#inst img{width:48px;height:48px;grid-row:1/3}
+#inst b{font:800 18px/1.2 var(--hd)}
+#inst p{margin:0;font-size:14.5px;line-height:1.4;color:var(--mute)}
+#inst .ia{grid-column:1/-1;display:grid;grid-template-columns:1.4fr 1fr;gap:10px;margin-top:8px}
+#inst .ia button{min-height:48px;border:2px solid var(--blue);background:#fff;color:var(--blue);font:700 17px/1.2 var(--hd)}
+#inst .ia button.pri{background:var(--blue);color:#fff}
+#inst .ia.one{grid-template-columns:1fr}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
@@ -226,6 +259,7 @@ footer b{color:var(--ink)}
         <div class="bd">
           <p id="ldesc"></p>
           <div class="facts" id="lfacts"></div>
+          <button class="srcbtn" id="srcbtn" type="button"><span>Notification ka asli text dekhein</span><i aria-hidden="true">→</i></button>
         </div>
       </div>
 
@@ -259,10 +293,35 @@ footer b{color:var(--ink)}
         <div class="big"><small>Kul (total)</small><b id="btot">₹0</b></div>
       </div>
       <div class="note">Har line ke saath uski sarkari line judi hai. Jo pakka nahi, wahan hum poochhte hain, andaaza nahi lagate.</div>
+      <div class="bact">
+        <button id="bretry" class="pri" type="button">Dobara try karein</button>
+        <button id="bclear" type="button">Bill saaf karein</button>
+      </div>
     </section>
   </main>
 
+  <div class="modal" id="srcm" role="dialog" aria-modal="true" aria-labelledby="srct">
+    <div class="msheet">
+      <div class="mtop">
+        <div><small>Sarkari text, jaisa notification mein likha hai</small><b id="srct">Notification 9/2025-Central Tax (Rate)</b></div>
+        <button class="mx" id="srcx" type="button" aria-label="Band karein">×</button>
+      </div>
+      <div class="mfacts" id="srcf"></div>
+      <blockquote class="mquote" id="srcq"></blockquote>
+      <p class="mnote" id="srcn"></p>
+      <a class="mlink" id="srcl" target="_blank" rel="noopener">Poori notification (PDF) kholein →</a>
+    </div>
+  </div>
+
   <footer id="foot"><b>Preview mode.</b> The kit server isn't answering, so only our list of 322 everyday names works. Start it with <code>python -m app.server</code> to search all 815 rate lines with Param 2.</footer>
+</div>
+
+<div id="inst" role="dialog" aria-labelledby="insth">
+  <div class="ibox">
+    <img src="/app/icons/icon-192.png" alt="" width="48" height="48">
+    <div><b id="insth">Vyapar Saathi install karein</b><p id="instp">Phone ki home screen par app ki tarah chalaiye. Tez khulta hai.</p></div>
+    <div class="ia" id="insta"><button class="pri" id="instgo" type="button">Install karein</button><button id="instno" type="button">Baad mein</button></div>
+  </div>
 </div>
 
 <script>
@@ -467,7 +526,7 @@ function billRender(){
   $("btax").textContent=fmt(tax);$("btot").textContent=fmt(tot);
 }
 $("blines").addEventListener("click",e=>{const b=e.target.closest(".pick button");if(!b)return;BILL[+b.dataset.k].pick=+b.dataset.j;billRender()});
-$("bgo").onclick=async()=>{
+async function runBill(){
   BILL=$("bt").value.split(/\n|,|;/).map(s=>s.trim()).filter(Boolean).map(parseLine).map(prep);
   billRender();view("bres");
   if(!LIVE)return;
@@ -480,11 +539,76 @@ $("bgo").onclick=async()=>{
     }catch(e){}
     p.loading=false;billRender();
   }));
+}
+$("bgo").onclick=runBill;
+// after a bill: retry the same bill from scratch, or clear it and start a new one
+$("bretry").onclick=runBill;
+$("bclear").onclick=()=>{BILL=[];$("bt").value="";billRender();view("home");$("bt").focus()};
+
+// citation: show the exact row of the notification this answer comes from
+const srcm=$("srcm");let srcFrom=null;
+function srcOpen(){srcm.classList.add("on");srcFrom=document.activeElement;$("srcx").focus();document.body.style.overflow="hidden"}
+function srcClose(){srcm.classList.remove("on");document.body.style.overflow="";if(srcFrom&&srcFrom.focus)srcFrom.focus()}
+$("srcx").onclick=srcClose;
+srcm.addEventListener("click",e=>{if(e.target===srcm)srcClose()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&srcm.classList.contains("on"))srcClose()});
+$("srcbtn").onclick=async()=>{
+  if(!cur)return;
+  const SCHN={I:"Schedule I (5%)",II:"Schedule II (18%)",III:"Schedule III (40%)",NIL:"Nil rated","II/III":"Schedule II or III"};
+  const fill=(facts,quote,note)=>{
+    $("srcf").innerHTML=facts.filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("");
+    $("srcq").textContent=quote;$("srcq").style.display=quote?"block":"none";
+    $("srcn").textContent=note||"";$("srcn").style.display=note?"block":"none";
+  };
+  $("srcl").href="https://github.com/VaarunSinha/vyapaarsathi/blob/main/src/data/raw/notification.pdf";
+  fill([SCHN[cur.s]||cur.s,cur.sn?"S.No "+cur.sn:"",cur.h?"HSN "+cur.h:""],cur.d,"Text dhoondh rahe hain…");
+  srcOpen();
+  try{
+    const r=await fetch("/api/source?id="+encodeURIComponent(cur.id));
+    if(!r.ok)throw new Error(r.status);
+    const s=await r.json();
+    if(s.excerpt){
+      let note="Yeh line Notification 9/2025 ke table se seedhi li gayi hai. Shabd wahi hain jo sarkari text mein hain.";
+      if(cur.c&&sel==="hi")note+=" Is item par 2,500 se upar ka rate Schedule II ki alag line se lagta hai.";
+      else if(s.note)note+=" "+s.note;
+      fill([SCHN[s.schedule]||"Schedule "+s.schedule,"S.No "+s.excerpt.sno,s.excerpt.hsn?"HSN "+s.excerpt.hsn:""],s.excerpt.text,note);
+    }else{
+      fill([SCHN[s.schedule]||s.schedule,s.hsn?"HSN "+s.hsn:""],s.description,"Yeh rate Notification 9/2025 ke text mein is roop mein nahi hai. Source: "+s.source+". "+(s.note||"")+" Bechne se pehle pakka karein.");
+    }
+  }catch(e){
+    fill([SCHN[cur.s]||cur.s,cur.sn?"S.No "+cur.sn:"",cur.h?"HSN "+cur.h:""],cur.d,"Poora text abhi nahi aa saka (internet ya server). Upar line ka chhota roop dikh raha hai. Poori notification neeche ke link se khulegi.");
+  }
 };
 }
 </script>
 
 <script>
+(function(){
+  const box=$g("inst");
+  function $g(i){return document.getElementById(i)}
+  const KEY="vs-install-later";
+  const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+  const later=()=>{const t=+localStorage.getItem(KEY)||0;return Date.now()-t<7*864e5};
+  const ua=navigator.userAgent;
+  const iOS=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  const iosSafari=iOS&&/Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
+  let dp=null,timer=null;
+  function hide(){box.classList.remove("on")}
+  function show(){if(standalone||later()||box.classList.contains("on"))return;box.classList.add("on")}
+  function soon(){clearTimeout(timer);timer=setTimeout(show,2500)}
+  $g("instno").onclick=()=>{try{localStorage.setItem(KEY,Date.now())}catch(e){}hide()};
+  $g("instgo").onclick=async()=>{
+    if(dp){dp.prompt();try{await dp.userChoice}catch(e){}dp=null;hide();return}
+    hide();
+  };
+  window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;soon()});
+  window.addEventListener("appinstalled",()=>{dp=null;hide()});
+  if(iosSafari&&!standalone){   // iOS has no install event: show the manual steps
+    $g("instp").textContent="Safari mein neeche Share dabaiye, phir 'Add to Home Screen' chuniye.";
+    $g("insta").classList.add("one");$g("instgo").style.display="none";$g("instno").textContent="Theek hai";
+    soon();
+  }
+})();
 if("serviceWorker" in navigator){window.addEventListener("load",()=>{navigator.serviceWorker.register("/app/sw.js",{scope:"/app/"}).catch(()=>{})})}
 (function(){const b=document.createElement("div");b.id="offbar";b.setAttribute("role","status");b.style.cssText="display:none;background:#0d1220;color:#fff;padding:10px 16px;font:600 14px/1.35 var(--hd,sans-serif);text-align:center";b.textContent="Internet band hai. Suggestions chalenge, par Param 2 search ke liye internet chahiye.";const put=()=>{if(!b.isConnected)document.body.prepend(b);b.style.display=navigator.onLine?"none":"block"};window.addEventListener("online",put);window.addEventListener("offline",put);if(document.readyState!=="loading")put();else document.addEventListener("DOMContentLoaded",put)})();
 </script>

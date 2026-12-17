@@ -8,6 +8,8 @@
 
 Hindi · Hinglish · Tamil · Bengali · English
 
+![PWA](https://img.shields.io/badge/PWA-installable-0c3fc5?logo=pwa&logoColor=white) ![Languages](https://img.shields.io/badge/languages-5-0c3fc5) ![Model](https://img.shields.io/badge/AI-Param%202%20Embedding-0c3fc5)
+
 [**Live app**](https://vyapaarsathi.useyukti.com) &nbsp;|&nbsp; [How it works](#-how-it-works) &nbsp;|&nbsp; [Run it](#-run-it-locally) &nbsp;|&nbsp; [Deploy](#-deploy-to-aws) &nbsp;|&nbsp; [Results](#-results)
 
 <br>
@@ -53,7 +55,20 @@ It also knows what it doesn't know:
 </table>
 </div>
 
-The app is installable as a PWA on phones. Pages: `/` landing, `/app/` the app, `/compare.html` side by side with keyword search.
+### 📲 It's a PWA: install it on your phone
+
+Vyapar Saathi is a **Progressive Web App**. There is nothing to download from a store.
+
+- **Android / Chrome:** open the app and tap **Install karein** on the prompt (or the browser menu, then *Install app*).
+- **iPhone / Safari:** tap **Share**, then **Add to Home Screen**. The app shows these steps itself.
+- Works full screen from the home screen, and the app shell and the 322 everyday-name suggestions work offline. Searching all 815 rate lines needs internet.
+
+Pages: `/` landing, `/app/` the app, `/compare.html` side by side with keyword search.
+
+### New in the app
+
+- **Tap the citation** (*Notification ka asli text dekhein*) to see the exact row of the notification the answer comes from: schedule, S.No, HSN and the full official wording.
+- **Poora bill** now has **Dobara try karein** (run the same bill again) and **Bill saaf karein** (clear it and start fresh).
 
 ## 📖 The story
 

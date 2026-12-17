@@ -8,6 +8,7 @@ Each query is cut to 200 characters; blank input returns "empty" and input witho
 import json, os, urllib.parse
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from .search import Engine
+from .source import get_source
 
 ENGINE = Engine()
 STATIC = os.path.join(os.path.dirname(__file__), "static")
@@ -34,6 +35,10 @@ class H(SimpleHTTPRequestHandler):
                 return self._json({"status": "error", "message": str(e)}, 500)
             ans["keyword"] = ENGINE.keyword(q)
             return self._json(ans)
+        if u.path == "/api/source":
+            rid = (urllib.parse.parse_qs(u.query).get("id") or [""])[0].strip()[:20]
+            src = get_source(rid)
+            return self._json(src if src else {"error": "unknown id"}, 200 if src else 404)
         if u.path == "/api/health":
             return self._json({"ok": True, "model": ENGINE.meta["model"], "rows": ENGINE.meta["n"]})
         return super().do_GET()
