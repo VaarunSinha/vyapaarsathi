@@ -3,3 +3,4 @@
 __pycache__/
 *.pyc
 .DS_Store
+# the built index in src/index/ is committed so the app runs without rebuilding

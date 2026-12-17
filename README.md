@@ -51,14 +51,20 @@ python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 export BHARATGEN_API_KEY=...                      # or copy .env.example to .env and fill it in
 python src/scripts/check_param.py --quick         # is the API reachable?
+cd src && python -m app.server                    # the built index is included, so this runs right away
+```
+
+To rebuild the index from scratch (only needed if the data changes):
+
+```bash
 python src/scripts/build_index.py                 # legal field, 815 rows
 python src/scripts/build_fields.py                # item, chapter and everyday-names fields
-python src/scripts/clean_hsn.py /path/to/HSN_SAC.xlsx   # writes src/data/hsn_clean.csv (already included)
+python src/scripts/clean_hsn.py src/data/raw/HSN_SAC.xlsx   # writes src/data/hsn_clean.csv (already included)
 python src/scripts/build_hsn_clean.py             # clean HSN field
 cd src && python -m app.server                    # http://localhost:8080 (PORT=8081 to change)
 ```
 
-Download `HSN_SAC.xlsx` from the GST portal's HSN search page (see `extra/docs/HSN.md`). `src/data/hsn_clean.csv` is included in the repo, so `clean_hsn.py` only needs to be run again if you start from a new download.
+The GST portal's HSN master list (`src/data/raw/HSN_SAC.xlsx`) and the rate notification (`src/data/raw/notification.pdf` and its text, `notification.txt`) are included. `src/data/hsn_clean.csv` is built from the Excel file and is also included, so `clean_hsn.py` only needs to run again if you start from a new download.
 
 Evaluation:
 
