@@ -1,0 +1,324 @@
+# Rebuild after editing: python3 scripts/build_names.py  (updates everyday_names.json and the page)
+# row | keyword that must appear in the row's official text ("-" = our judgement) | Hindi | Hinglish | English | Tamil | Bengali
+S1-010|honey|शहद|shahad|honey|தேன்|মধু
+S1-007|ghee|घी|ghee|ghee|நெய்|ঘি
+S1-007|Butter|मक्खन|makhan|butter|வெண்ணெய்|মাখন
+S1-008|Cheese|चीज़|cheese slice|cheese|பாலாடைக்கட்டி|চিজ
+S1-005|Yoghurt|पैकेट वाला दही|packet dahi|packaged curd|பாக்கெட் தயிர்|প্যাকেটের দই
+S1-004|Milk and cream|मिल्कमेड|condensed milk|condensed milk|கண்டென்ஸ்டு பால்|কনডেন্সড মিল্ক
+S1-151|milk|फ्लेवर्ड दूध|flavoured milk|flavoured milk|சுவையூட்டிய பால்|ফ্লেভার্ড দুধ
+S1-149|Soya milk|सोया दूध|soya milk|soy milk|சோயா பால்|সয়া দুধ
+S1-020|leguminous|अरहर दाल|arhar dal|toor dal|துவரம் பருப்பு|অড়হর ডাল
+S1-020|leguminous|मूंग दाल|moong dal|moong dal|பாசிப்பருப்பு|মুগ ডাল
+S1-020|leguminous|चना दाल|chana dal|bengal gram dal|கடலைப் பருப்பு|ছোলার ডাল
+S1-020|leguminous|मसूर दाल|masoor dal|red lentils|மசூர் பருப்பு|মসুর ডাল
+S1-020|leguminous|उड़द दाल|urad dal|black gram|உளுத்தம் பருப்பு|কলাইয়ের ডাল
+S1-020|leguminous|राजमा|rajma|kidney beans|ராஜ்மா|রাজমা
+S1-020|leguminous|काबुली चना|kabuli chana|chickpeas|கொண்டைக்கடலை|কাবুলি ছোলা
+S1-022|Cashew|काजू|kaju|cashew|முந்திரி|কাজু
+S1-022|desiccated coconut|नारियल बुरादा|nariyal burada|desiccated coconut|தேங்காய்த் துருவல்|নারকেল কোরা
+S1-023|nuts|बादाम|badam|almonds|பாதாம்|আমন্ড
+S1-023|nuts|अखरोट|akhrot|walnuts|அக்ரூட்|আখরোট
+S1-023|nuts|पिस्ता|pista|pistachio|பிஸ்தா|পেস্তা
+S1-023|areca|सुपारी|supari|betel nut|பாக்கு|সুপারি
+S1-025|makhana|मखाना|makhana|fox nuts|தாமரை விதை|মাখানা
+S1-026|Dates|खजूर|khajoor|dates|பேரீச்சம்பழம்|খেজুর
+S1-026|figs|अंजीर|anjeer|dried figs|அத்திப்பழம்|ডুমুর
+S1-028|raisins|किशमिश|kishmish|raisins|உலர் திராட்சை|কিশমিশ
+S1-033|Coffee|कॉफ़ी|coffee|coffee powder|காபி தூள்|কফি
+S1-135|coffee|इंस्टेंट कॉफ़ी|instant coffee|instant coffee|இன்ஸ்டன்ட் காபி|ইনস্ট্যান্ট কফি
+S1-034|Tea|चाय पत्ती|chai patti|tea leaves|தேயிலை|চা পাতা
+S1-034|Tea|ग्रीन टी|green tea|green tea|கிரீன் டீ|গ্রিন টি
+S1-036|Pepper|काली मिर्च|kali mirch|black pepper|மிளகு|গোলমরিচ
+S1-036|Capsicum|लाल मिर्च पाउडर|lal mirch powder|red chilli powder|மிளகாய்த் தூள்|লঙ্কা গুঁড়ো
+S1-038|Cinnamon|दालचीनी|dalchini|cinnamon|பட்டை|দারচিনি
+S1-039|Cloves|लौंग|laung|cloves|கிராம்பு|লবঙ্গ
+S1-040|cardamoms|इलायची|elaichi|cardamom|ஏலக்காய்|এলাচ
+S1-040|Nutmeg|जायफल|jaiphal|nutmeg|ஜாதிக்காய்|জায়ফল
+S1-041|cumin|जीरा|jeera|cumin|சீரகம்|জিরে
+S1-041|fennel|सौंफ|saunf|fennel seeds|சோம்பு|মৌরি
+S1-041|coriander|धनिया|dhaniya beej|coriander seeds|கொத்தமல்லி விதை|ধনে
+S1-042|turmeric|हल्दी|haldi|turmeric powder|மஞ்சள் தூள்|হলুদ গুঁড়ো
+S1-042|Ginger|सोंठ|saunth|dry ginger|சுக்கு|শুকনো আদা
+S1-042|saffron|केसर|kesar|saffron|குங்குமப்பூ|জাফরান
+S1-043|Wheat|पैकेट वाला गेहूं|packet gehun|packaged wheat|பாக்கெட் கோதுமை|প্যাকেটের গম
+S1-048|Rice|पैकेट वाला चावल|packet chawal|packaged rice|பாக்கெட் அரிசி|প্যাকেটের চাল
+S1-050|Bajra|बाजरा|bajra|pearl millet|கம்பு|বাজরা
+S1-050|Ragi|रागी|ragi|finger millet|கேழ்வரகு|রাগি
+S1-050|Jawar|ज्वार|jowar|sorghum|சோளம்|জোয়ার
+S1-046|Oats|ओट्स|oats|oats|ஓட்ஸ்|ওটস
+S1-051|Wheat or meslin flour|पैकेट वाला आटा|packet atta|packaged wheat flour|பாக்கெட் கோதுமை மாவு|প্যাকেটের আটা
+S1-052|maize|मक्के का आटा|makki ka atta|maize flour|மக்காச்சோள மாவு|ভুট্টার আটা
+S1-053|suji|सूजी|suji|semolina|ரவை|সুজি
+S1-053|dalia|दलिया|daliya|broken wheat|கோதுமை ரவை|ডালিয়া
+S1-056|pulses|बेसन|besan|gram flour|கடலை மாவு|বেসন
+S1-062|Ground-nuts|मूंगफली|moongphali|peanuts|வேர்க்கடலை|চিনাবাদাম
+S1-084|Soya-bean oil|सोयाबीन तेल|soyabean tel|soybean oil|சோயா எண்ணெய்|সয়াবিন তেল
+S1-085|Ground-nut oil|मूंगफली का तेल|moongphali tel|groundnut oil|கடலை எண்ணெய்|বাদাম তেল
+S1-089|Sunflower|सूरजमुखी तेल|sunflower tel|sunflower oil|சூரியகாந்தி எண்ணெய்|সূর্যমুখী তেল
+S1-090|Coconut|नारियल तेल|nariyal tel|coconut oil|தேங்காய் எண்ணெய்|নারকেল তেল
+S1-091|mustard|सरसों का तेल|sarson tel|mustard oil|கடுகு எண்ணெய்|সর্ষের তেল
+S1-093|hydrogenated|वनस्पति घी|vanaspati dalda|vanaspati|வனஸ்பதி|বনস্পতি
+S1-105|sugar|चीनी|cheeni|sugar|சர்க்கரை|চিনি
+S1-106|Jaggery|गुड़|gud|jaggery|வெல்லம்|গুড়
+S1-107|mishri|मिश्री|mishri|rock sugar|கற்கண்டு|মিছরি
+S1-107|batasha|बताशा|batasha|batasha|பதாஷா|বাতাসা
+S1-110|confectionary|टॉफ़ी|toffee|candy|மிட்டாய்|লজেন্স
+S1-116|Chocolates|चॉकलेट|chocolate|chocolate|சாக்லேட்|চকোলেট
+S1-115|Cocoa powder|कोको पाउडर|cocoa powder|cocoa powder|கோகோ தூள்|কোকো পাউডার
+S1-119|Seviyan|सेवइयां|seviyan|vermicelli|சேமியா|সেমাই
+S1-119|Pasta|मैगी नूडल्स|maggi noodles|instant noodles|நூடுல்ஸ்|নুডলস
+S1-119|Pasta|पास्ता|pasta|pasta|பாஸ்தா|পাস্তা
+S1-120|Tapioca|साबूदाना|sabudana|sago|ஜவ்வரிசி|সাবু
+S1-121|Puffed rice|मुरमुरे|murmura|puffed rice|பொரி|মুড়ি
+S1-121|flattened|पोहा|poha|flattened rice|அவல்|চিঁড়ে
+S1-122|Corn flakes|कॉर्नफ्लेक्स|cornflakes|corn flakes|கார்ன்ஃப்ளேக்ஸ்|কর্নফ্লেক্স
+S1-123|biscuits|बिस्किट|biscuit|biscuits|பிஸ்கட்|বিস্কুট
+S1-123|cakes|केक|cake|cake|கேக்|কেক
+S1-123|bakers|खारी|khari|puff pastry|காரி|খারি
+S1-124|Rusks|रस्क|rusk toast|rusk|ரஸ்க்|টোস্ট বিস্কুট
+S1-125|-|अचार|achaar|pickle|ஊறுகாய்|আচার
+S1-131|Jams|जैम|jam|jam|ஜாம்|জ্যাম
+S1-133|juices|फलों का जूस|juice dabba|packaged juice|பழச்சாறு|ফলের রস
+S1-150|Fruit pulp|फ्रूटी|fruit drink|mango drink|மாம்பழ பானம்|ফ্রুট ড্রিঙ্ক
+S1-134|coconut water|पैकेट नारियल पानी|nariyal pani packet|packaged coconut water|இளநீர் பாக்கெட்|প্যাকেটের ডাবের জল
+S1-139|sauces|टमाटर सॉस|ketchup|tomato ketchup|தக்காளி சாஸ்|টমেটো সস
+S1-139|mixed condiments|गरम मसाला|garam masala|spice mix|மசாலா தூள்|গরম মশলা
+S1-140|Soups|सूप|soup packet|instant soup|சூப்|স্যুপ
+S1-141|Ice cream|आइसक्रीम|icecream|ice cream|ஐஸ்கிரீம்|আইসক্রিম
+S1-141|edible ice|कुल्फी|kulfi|kulfi|குல்பி|কুলফি
+S1-142|soya bari|सोया बड़ी|soya chunks|soya chunks|சோயா சங்க்ஸ்|সয়াবিন বড়ি
+S1-142|mungodi|मंगोड़ी|mangodi|lentil dumplings|வடாம்|বড়ি
+S1-143|Namkeens|नमकीन|namkeen|namkeen|மிக்சர்|চানাচুর
+S1-143|bhujia|भुजिया|bhujia|bhujia|ஓமப்பொடி|ভুজিয়া
+S1-146|Waters|पानी की बोतल|bisleri paani|bottled water|தண்ணீர் பாட்டில்|জলের বোতল
+S1-138|Yeasts|ख़मीर|yeast|yeast|ஈஸ்ட்|ইস্ট
+S1-077|Mehendi|मेहंदी कोन|mehndi cone|henna cone|மருதாணி கோன்|মেহেন্দি কোন
+S1-244|Talcum|पाउडर|talcum powder|talcum powder|முகப் பவுடர்|পাউডার
+S1-245|Hair oil|बालों का तेल|baalon ka tel|hair oil|தலை எண்ணெய்|চুলের তেল
+S1-245|shampoo|शैम्पू|shampoo|shampoo|ஷாம்பு|শ্যাম্পু
+S1-246|Toothpaste|टूथपेस्ट|toothpaste|toothpaste|பற்பசை|টুথপেস্ট
+S1-247|Tooth powder|मंजन|manjan|tooth powder|பல்பொடி|দাঁতের মাজন
+S1-248|floss|डेंटल फ्लॉस|dental floss|dental floss|பல் நூல்|ডেন্টাল ফ্লস
+S1-249|Shaving cream|शेविंग क्रीम|shaving cream|shaving cream|ஷேவிங் கிரீம்|শেভিং ক্রিম
+S1-249|aftershave|आफ्टरशेव|aftershave|aftershave|ஆஃப்டர்ஷேவ்|আফটারশেভ
+S1-250|Agarbatti|अगरबत्ती|agarbatti|incense sticks|ஊதுபத்தி|ধূপকাঠি
+S1-250|dhoop|धूपबत्ती|dhoop batti|dhoop|சாம்பிராணி|ধুনো
+S1-251|Toilet Soap|नहाने का साबुन|nahane ka sabun|bath soap|குளியல் சோப்பு|গায়ে মাখার সাবান
+S1-253|Candles|मोमबत्ती|mombatti|candles|மெழுகுவர்த்தி|মোমবাতি
+S1-504|Tooth brushes|टूथब्रश|toothbrush|toothbrush|பல் துலக்கி|টুথব্রাশ
+S1-506|Combs|कंघी|kanghi|comb|சீப்பு|চিরুনি
+S1-506|hairpins|हेयर पिन|hair pin clip|hair clips|ஹேர் பின்|চুলের ক্লিপ
+S1-503|Broomsticks|झाड़ू|jhadu|broom|துடைப்பம்|ঝাঁটা
+S1-235|bandages|पट्टी|patti bandage|bandage|கட்டுத் துணி|ব্যান্ডেজ
+S1-235|adhesive plasters|बैंड-एड|band aid|adhesive plaster|பிளாஸ்திரி|ব্যান্ড এইড
+S1-349|cotton wool|रुई|rui|cotton wool|பஞ்சு|তুলো
+S1-226|medicines|दवाई|dawai|medicine|மருந்து|ওষুধ
+S1-229|Ayurvedic|आयुर्वेदिक दवा|ayurvedic dawai|ayurvedic medicine|ஆயுர்வேத மருந்து|আয়ুর্বেদিক ওষুধ
+S1-225|Oral re-hydration|ओआरएस|ORS ghol|ORS|ஓ.ஆர்.எஸ்|ওআরএস
+S1-475|Glucometer|ग्लूकोमीटर|glucometer|glucometer|குளுக்கோமீட்டர்|গ্লুকোমিটার
+S1-488|Thermometers|थर्मामीटर|thermometer|thermometer|வெப்பமானி|থার্মোমিটার
+S1-275|gloves|सर्जिकल दस्ताने|surgical gloves|medical gloves|அறுவை கையுறை|সার্জিক্যাল গ্লাভস
+S1-265|Feeding bottles|दूध की बोतल|feeding bottle|baby feeding bottle|பால் புட்டி|ফিডিং বোতল
+S1-276|Rubber bands|रबर बैंड|rubber band|rubber bands|ரப்பர் பேண்ட்|রাবার ব্যান্ড
+S1-496|balloons|गुब्बारे|gubbare|balloons|பலூன்|বেলুন
+S1-497|tricycles|तिपहिया साइकिल|bachon ki tricycle|kids tricycle|மூன்று சக்கர சைக்கிள்|ট্রাইসাইকেল
+C11|Toys|खिलौने|khilone|toys|பொம்மைகள்|খেলনা
+C11|dolls|गुड़िया|gudiya|doll|பொம்மை|পুতুল
+S1-498|carom|कैरम|carrom|carrom board|கேரம் பலகை|ক্যারম বোর্ড
+S1-498|ludo|लूडो|ludo|ludo|லூடோ|লুডো
+S1-498|Playing cards|ताश|taash patte|playing cards|சீட்டுக்கட்டு|তাস
+S1-498|chess|शतरंज|shatranj|chess board|சதுரங்கம்|দাবা
+S1-499|Sports goods|क्रिकेट बैट|cricket bat|cricket bat|கிரிக்கெட் மட்டை|ক্রিকেট ব্যাট
+S1-499|Sports goods|फुटबॉल|football|football|கால்பந்து|ফুটবল
+S1-499|Sports goods|बैडमिंटन रैकेट|badminton racket|badminton racket|பேட்மிண்டன் மட்டை|ব্যাডমিন্টন র‍্যাকেট
+S1-323|Kites|पतंग|patang|kite|பட்டம்|ঘুড়ি
+S1-410|geometry boxes|ज्योमेट्री बॉक्स|geometry box|geometry box|ஜியோமெட்ரி பெட்டி|জ্যামিতি বাক্স
+S1-410|colour boxes|रंग का डिब्बा|colour box|colour box|வண்ணப் பெட்டி|রঙের বাক্স
+C09|Pencils|पेंसिल|pencil|pencil|பென்சில்|পেন্সিল
+C09|erasers|रबर|rubber eraser|eraser|அழிப்பான்|ইরেজার
+C09|sharpeners|शार्पनर|sharpener|sharpener|சீவி|শার্পনার
+C09|crayons|क्रेयॉन|crayons|crayons|கிரையான்|ক্রেয়ন
+C10|Exercise books|कॉपी|copy notebook|notebook|நோட்டுப் புத்தகம்|খাতা
+S2-186|Registers|रजिस्टर|register|register|பதிவேடு|রেজিস্টার খাতা
+S2-186|diaries|डायरी|diary|diary|நாட்குறிப்பு|ডায়েরি
+S2-183|Envelopes|लिफ़ाफ़ा|lifafa|envelope|உறை|খাম
+S2-193|greetings|शादी का कार्ड|shaadi card|wedding card|திருமண அழைப்பிதழ்|বিয়ের কার্ড
+S2-193|greetings|ग्रीटिंग कार्ड|greeting card|greeting card|வாழ்த்து அட்டை|শুভেচ্ছা কার্ড
+S2-194|Calendars|कैलेंडर|calendar|calendar|நாட்காட்டி|ক্যালেন্ডার
+S2-057|ink|स्याही|syahi|ink|மை|কালি
+S2-055|students|वॉटर कलर|water colour|water colours|வாட்டர் கலர்|জল রং
+S2-075|glues|फेविकोल|fevicol gond|glue|பசை|আঠা
+S2-071|Modelling pastes|क्ले|clay khilona|modelling clay|களிமண் பொம்மை|খেলার মাটি
+S2-167|writing|ए4 कागज़|A4 paper rim|printing paper|அச்சுத் தாள்|এ ফোর কাগজ
+S1-416|iron & steel|स्टील के बर्तन|steel ke bartan|steel utensils|எஃகு பாத்திரம்|স্টিলের বাসন
+S1-416|iron & steel|स्टील की थाली|steel thali|steel plate|எஃகுத் தட்டு|স্টিলের থালা
+S1-416|iron & steel|टिफ़िन डिब्बा|steel tiffin|steel lunch box|டிபன் பாக்ஸ்|টিফিন বাক্স
+S1-416|iron & steel|लोहे की कड़ाही|lohe ki kadhai|iron wok|இரும்பு வாணலி|লোহার কড়াই
+S1-417|copper|पीतल के बर्तन|pital ke bartan|brass utensils|பித்தளை பாத்திரம்|পিতলের বাসন
+S1-417|copper|तांबे का लोटा|tambe ka lota|copper pot|செம்புப் பாத்திரம்|তামার ঘটি
+S1-417|copper|पीतल के दीये|pital ke diye|brass lamps|பித்தளை விளக்கு|পিতলের প্রদীপ
+S1-419|aluminium|एल्युमिनियम पतीला|aluminium patila|aluminium pot|அலுமினிய பாத்திரம்|অ্যালুমিনিয়ামের হাঁড়ি
+S1-403|porcelain|चीनी मिट्टी के कप|crockery cup plate|porcelain crockery|பீங்கான் பாத்திரம்|চীনামাটির বাসন
+C06|clay lamps|मिट्टी के दीये|mitti ke diye|clay diyas|மண் அகல் விளக்கு|মাটির প্রদীপ
+S1-304|Kitchenware of wood|चकला बेलन|chakla belan|rolling board and pin|சப்பாத்திக் கட்டை|চাকি বেলুন
+S1-306|clothes hangers|लकड़ी का हैंगर|lakdi ka hanger|wooden hanger|மரக் கொக்கி|কাঠের হ্যাঙ্গার
+S1-311|basketware|टोकरी|tokri|basket|கூடை|ঝুড়ি
+S1-490|bamboo|बांस का फ़र्नीचर|bamboo furniture|cane furniture|பிரம்பு நாற்காலி|বেতের আসবাব
+S1-495|Hurricane lanterns|लालटेन|laltain|lantern|லாந்தர் விளக்கு|লণ্ঠন
+S1-414|Kerosene burners|मिट्टी तेल का स्टोव|kerosene stove|kerosene stove|மண்ணெண்ணெய் அடுப்பு|কেরোসিন স্টোভ
+S1-413|Sewing needles|सुई|sui|sewing needle|ஊசி|সুঁচ
+S1-332|Cotton sewing thread|धागा|dhaga|sewing thread|நூல்|সুতো
+S1-435|Sewing machines|सिलाई मशीन|silai machine|sewing machine|தையல் இயந்திரம்|সেলাই মেশিন
+S1-505|Slide fasteners|ज़िप|zip chain|zipper|ஜிப்|চেন জিপ
+S1-420|Bells|पूजा की घंटी|pooja ghanti|temple bell|மணி|পুজোর ঘণ্টা
+S1-293|Idols|मूर्ति|murti|idol|சிலை|মূর্তি
+S1-515|Rosaries|माला|jaap mala|prayer beads|ஜெபமாலை|জপমালা
+S1-515|Hawan samagri|हवन सामग्री|havan samagri|havan samagri|ஹோம பொருட்கள்|হোমের সামগ্রী
+S1-289|cotton|कपड़े का थैला|kapde ka thaila|cotton bag|துணிப் பை|কাপড়ের ব্যাগ
+S1-290|jute|जूट का थैला|jute bag|jute bag|சணல் பை|পাটের ব্যাগ
+S1-319|Paper Sacks|कागज़ का लिफ़ाफ़ा|paper bag|paper bag|காகிதப் பை|কাগজের ঠোঙা
+S1-322|Cartons|गत्ते का डिब्बा|gatte ka dibba|cardboard box|அட்டைப் பெட்டி|পিচবোর্ডের বাক্স
+S1-355|ropes|रस्सी|rassi|rope|கயிறு|দড়ি
+S1-362|Mats|चटाई|chatai|mat|பாய்|মাদুর
+S1-363|Coir mats|पायदान|paydaan doormat|doormat|மிதியடி|পাপোশ
+S1-363|durries|दरी|dari|durrie|ஜமக்காளம்|শতরঞ্জি
+S1-358|Carpets|क़ालीन|kaleen|carpet|கம்பளம்|কার্পেট
+S1-334|Woven fabrics of cotton|सूती कपड़ा|suti kapda|cotton fabric|பருத்தித் துணி|সুতির কাপড়
+S1-326|silk|रेशमी कपड़ा|reshmi kapda|silk fabric|பட்டுத் துணி|রেশমের কাপড়
+S1-342|manmade|सिंथेटिक कपड़ा|synthetic kapda|polyester fabric|செயற்கைத் துணி|সিন্থেটিক কাপড়
+S1-373|zari|ज़री गोटा|zari gota|zari lace|சரிகை|জরি
+S1-493|Cotton quilts|रज़ाई|razai|cotton quilt|மெத்தை போர்வை|লেপ
+S1-390|made up textile|चादर|chaadar bedsheet|bedsheet|படுக்கை விரிப்பு|বিছানার চাদর
+S1-390|made up textile|तौलिया|tauliya|towel|துண்டு|তোয়ালে
+S1-390|made up textile|परदे|parde|curtains|திரைச்சீலை|পর্দা
+S1-390|made up textile|तकिये का कवर|takiye ka cover|pillow cover|தலையணை உறை|বালিশের ওয়াড়
+S1-388|knitted|टी-शर्ट|t-shirt|t-shirt|டி-ஷர்ட்|টি-শার্ট
+S1-388|knitted|बनियान|baniyan|vest|பனியன்|গেঞ্জি
+S1-388|knitted|मोज़े|moze|socks|காலுறை|মোজা
+S1-388|knitted|स्वेटर|sweater|sweater|ஸ்வெட்டர்|সোয়েটার
+S1-389|not knitted|कुर्ता|kurta|kurta|குர்தா|কুর্তা
+S1-389|not knitted|कमीज़|shirt|shirt|சட்டை|জামা
+S1-389|not knitted|जींस|jeans|jeans|ஜீன்ஸ்|জিন্স
+S1-389|not knitted|पजामा|pajama|pyjama|பைஜாமா|পাজামা
+S1-389|not knitted|लुंगी|lungi|lungi|லுங்கி|লুঙ্গি
+S1-389|not knitted|धोती|dhoti|dhoti|வேட்டி|ধুতি
+S1-389|not knitted|दुपट्टा|dupatta|stole|துப்பட்டா|ওড়না
+S1-389|not knitted|फ्रॉक|frock|girls dress|சிறுமியர் உடை|ফ্রক
+S1-389|not knitted|रूमाल|rumal|handkerchief|கைக்குட்டை|রুমাল
+S1-389|-|साड़ी|saree|saree|புடவை|শাড়ি
+S1-393|Textile caps|टोपी|topi|cap|தொப்பி|টুপি
+S1-392|Footwear|चप्पल|chappal|slippers|செருப்பு|চটি
+S1-392|Footwear|जूते|joote|shoes|காலணி|জুতো
+S1-392|Footwear|सैंडल|sandal|sandals|சாண்டல்|স্যান্ডেল
+S1-392|Footwear|हवाई चप्पल|hawai chappal|flip flops|ரப்பர் செருப்பு|হাওয়াই চটি
+S1-392|Footwear|स्कूल के जूते|school shoes|school shoes|பள்ளிக் காலணி|স্কুলের জুতো
+S1-395|Umbrellas|छाता|chhata|umbrella|குடை|ছাতা
+S1-397|Walking-sticks|छड़ी|chhadi|walking stick|கைத்தடி|লাঠি
+S1-482|Spectacles|चश्मा|chashma|spectacles|மூக்குக் கண்ணாடி|চশমা
+S1-480|Contact lenses|कॉन्टैक्ट लेंस|contact lens|contact lens|கான்டாக்ட் லென்ஸ்|কন্ট্যাক্ট লেন্স
+S1-481|Frames|चश्मे का फ्रेम|chashme ka frame|spectacle frame|கண்ணாடி பிரேம்|চশমার ফ্রেম
+S1-456|Bicycles|साइकिल|cycle|bicycle|மிதிவண்டி|সাইকেল
+S1-458|bicycles|साइकिल की चेन|cycle chain|bicycle parts|சைக்கிள் உதிரிபாகம்|সাইকেলের চেন
+S1-272|bicycles|साइकिल का टायर|cycle tyre|bicycle tyre|சைக்கிள் டயர்|সাইকেলের টায়ার
+S1-441|Electrically operated vehicles|इलेक्ट्रिक स्कूटर|electric scooty|electric scooter|மின்சார ஸ்கூட்டர்|ইলেকট্রিক স্কুটার
+S1-461|hand carts|ठेला|thela|hand cart|தள்ளுவண்டி|ঠেলাগাড়ি
+S1-442|Tractors|ट्रैक्टर|tractor|tractor|டிராக்டர்|ট্রাক্টর
+S1-428|Solar water heater|सोलर गीज़र|solar geyser|solar water heater|சோலார் வாட்டர் ஹீட்டர்|সোলার গিজার
+S1-415|Solar cookers|सोलर कुकर|solar cooker|solar cooker|சோலார் குக்கர்|সোলার কুকার
+S1-425|Hand pumps|हैंडपंप|handpump|hand pump|கை பம்பு|টিউবওয়েল
+S1-431|Sprinklers|स्प्रिंकलर|sprinkler drip|drip irrigation|சொட்டுநீர்ப் பாசனம்|স্প্রিংকলার
+C15|Motorcycles|मोटरसाइकिल|bike motorcycle|motorcycle|மோட்டார் சைக்கிள்|মোটরসাইকেল
+C13|Television|टीवी|TV|television|தொலைக்காட்சி|টিভি
+C14|Air conditioning|एसी|AC|air conditioner|ஏசி|এসি
+C16|Aerated waters|कोल्ड ड्रिंक|cold drink|soft drink|குளிர்பானம்|কোল্ড ড্রিঙ্ক
+C17|milk|दूध|doodh|milk|பால்|দুধ
+C18|paneer|पनीर|paneer|cottage cheese|பனீர்|ছানা
+C19|Loose wheat flour|खुला आटा|khula atta|loose flour|உதிரி மாவு|খোলা আটা
+C20|Fresh vegetables|सब्ज़ी|sabzi|vegetables|காய்கறி|সবজি
+S2-001|Artificial honey|नकली शहद|artificial honey|artificial honey|செயற்கைத் தேன்|কৃত্রিম মধু
+S2-004|Vinegar|सिरका|sirka|vinegar|வினிகர்|ভিনিগার
+S2-009|cement|सीमेंट|cement|cement|சிமெண்ட்|সিমেন্ট
+S2-007|Marble|संगमरमर|marble patthar|marble|பளிங்கு|মার্বেল
+S2-008|Granite|ग्रेनाइट|granite|granite|கிரானைட்|গ্রানাইট
+S2-023|Coal|कोयला|koyla|coal|நிலக்கரி|কয়লা
+S2-031|Petroleum jelly|वैसलीन|vaseline|petroleum jelly|வாஸ்லின்|ভেসলিন
+S2-052|distempers|डिस्टेंपर|distemper|wall paint|சுவர் பெயிண்ட்|দেওয়ালের রং
+S2-050|Paints|पेंट|paint|paint|பெயிண்ட்|রং
+S2-058|Essential oils|इत्र|itra attar|attar|அத்தர்|আতর
+S2-060|Perfumes|परफ्यूम|perfume|perfume|வாசனை திரவியம்|সুগন্ধি
+S2-064|deodorants|डियो|deo|deodorant|டியோடரண்ட்|ডিওডোরেন্ট
+S2-061|make-up|फेस क्रीम|face cream|face cream|முகக் கிரீம்|ফেস ক্রিম
+S2-061|make-up|लिपस्टिक|lipstick|lipstick|உதட்டுச் சாயம்|লিপস্টিক
+S2-061|make-up|काजल|kajal|kohl|கண் மை|কাজল
+S2-061|make-up|नेल पॉलिश|nail polish|nail polish|நகப்பூச்சு|নেল পালিশ
+S2-061|sunscreen|सनस्क्रीन|sunscreen|sunscreen|சன்ஸ்கிரீன்|সানস্ক্রিন
+S2-062|hair|बालों का रंग|hair colour|hair dye|முடிச் சாயம்|চুলের রং
+S2-062|hair|हेयर जेल|hair gel|hair gel|ஹேர் ஜெல்|হেয়ার জেল
+S2-063|oral|माउथवॉश|mouthwash|mouthwash|வாய் கொப்பளிப்பான்|মাউথওয়াশ
+S2-066|-|कपड़े धोने का साबुन|kapde ka sabun|laundry soap|துணி சோப்பு|কাপড় কাচার সাবান
+S2-067|washing preparations|सर्फ़|surf washing powder|detergent powder|சலவைத் தூள்|ডিটারজেন্ট
+S2-067|washing preparations|बर्तन धोने का लिक्विड|dishwash liquid|dishwash liquid|பாத்திரம் கழுவும் திரவம்|বাসন মাজার লিকুইড
+S2-067|-|फ़र्श साफ़ करने का लिक्विड|floor cleaner|floor cleaner|தரை சுத்தம் திரவம்|মেঝে মোছার লিকুইড
+S2-070|Polishes|बूट पॉलिश|boot polish|shoe polish|காலணி பாலிஷ்|জুতোর কালি
+S2-070|scouring|बर्तन धोने का पाउडर|vim powder|scouring powder|பாத்திரத் தூள்|বাসন মাজার পাউডার
+S2-080|Fireworks|पटाखे|patakhe|firecrackers|பட்டாசு|বাজি
+S2-095|Insecticides|मच्छर की अगरबत्ती|machhar coil|mosquito coil|கொசுவர்த்தி|মশার ধূপ
+S2-095|Insecticides|कॉकरोच स्प्रे|cockroach spray|insect spray|கரப்பான் ஸ்ப்ரே|আরশোলার স্প্রে
+S2-095|rodenticides|चूहे मारने की दवा|chuha dawai|rat poison|எலி மருந்து|ইঁদুর মারার বিষ
+S2-118|Tubes, pipes|पीवीसी पाइप|PVC pipe|plastic pipe|பிவிசி குழாய்|পিভিসি পাইপ
+S2-120|tape|सेलो टेप|cello tape|adhesive tape|ஒட்டு நாடா|সেলোটেপ
+S2-124|plastics|प्लास्टिक का डिब्बा|plastic dabba|plastic container|பிளாஸ்டிக் டப்பா|প্লাস্টিকের কৌটো
+S2-125|household articles|प्लास्टिक की बाल्टी|plastic balti|plastic bucket|பிளாஸ்டிக் வாளி|প্লাস্টিকের বালতি
+S2-125|household articles|प्लास्टिक का मग|plastic mug|plastic mug|பிளாஸ்டிக் குவளை|প্লাস্টিকের মগ
+S2-137|pneumatic tyres|बाइक का टायर|bike tyre|motorcycle tyre|பைக் டயர்|বাইকের টায়ার
+S2-145|suit-cases|सूटकेस|suitcase|suitcase|பெட்டி|সুটকেস
+S2-145|school satchels|स्कूल बैग|school bag|school bag|பள்ளிப் பை|স্কুল ব্যাগ
+S2-146|leather|चमड़े की बेल्ट|leather belt|leather belt|தோல் பெல்ட்|চামড়ার বেল্ট
+S2-159|Plywood|प्लाईवुड|plywood|plywood|ஒட்டுப்பலகை|প্লাইউড
+S2-161|Wooden frames|फोटो फ्रेम|photo frame|photo frame|புகைப்படச் சட்டம்|ছবির ফ্রেম
+S2-162|joinery|लकड़ी का दरवाज़ा|lakdi ka darwaza|wooden door|மரக் கதவு|কাঠের দরজা
+S2-184|Toilet paper|टिशू पेपर|tissue paper|tissue paper|டிஷ்யூ பேப்பர்|টিস্যু পেপার
+S2-200|sacks|प्लास्टिक की बोरी|plastic bori|woven sack|சாக்குப் பை|প্লাস্টিকের বস্তা
+S2-212|-|हेलमेट|helmet|helmet|தலைக்கவசம்|হেলমেট
+S2-214|Artificial flowers|नकली फूल|plastic phool|artificial flowers|செயற்கைப் பூக்கள்|নকল ফুল
+S2-216|Wigs|विग|wig|wig|விக்|পরচুলা
+S2-238|tiles|टाइल्स|tiles|floor tiles|தரை ஓடு|টাইলস
+S2-240|wash basins|वॉश बेसिन|wash basin|wash basin|கை கழுவும் தொட்டி|বেসিন
+S2-240|water closet|कमोड|commode|toilet seat|கழிப்பறை இருக்கை|কমোড
+S2-249|mirrors|शीशा|sheesha aaina|mirror|கண்ணாடி|আয়না
+S2-250|bottles|काँच की बोतल|kaanch ki bottle|glass bottle|கண்ணாடி பாட்டில்|কাচের বোতল
+S2-252|Glassware|काँच के गिलास|kaanch ke glass|glass tumblers|கண்ணாடி டம்ளர்|কাচের গ্লাস
+S2-268|bars and rods|सरिया|sariya|steel rods|கம்பி|রড
+S2-029|Petroleum oils|इंजन ऑयल|engine oil|engine oil|என்ஜின் ஆயில்|ইঞ্জিন অয়েল
+C21|-|मोबाइल फ़ोन|mobile phone|mobile phone|மொபைல் போன்|মোবাইল ফোন
+C21|-|स्मार्टफ़ोन|smartphone|smartphone|ஸ்மார்ட்போன்|স্মার্টফোন
+C22|-|मोबाइल चार्जर|mobile charger|phone charger|மொபைல் சார்ஜர்|মোবাইল চার্জার
+C22|-|इन्वर्टर|inverter|inverter|இன்வெர்ட்டர்|ইনভার্টার
+C23|-|इन्वर्टर बैटरी|inverter battery|inverter battery|இன்வெர்ட்டர் பேட்டரி|ইনভার্টার ব্যাটারি
+C23|-|पावर बैंक|power bank|power bank|பவர் பேங்க்|পাওয়ার ব্যাংক
+C24|-|बैटरी सेल|cell battery|AA battery cell|பேட்டரி செல்|ব্যাটারি সেল
+C25|-|ईयरफ़ोन|earphone|earphones|இயர்போன்|ইয়ারফোন
+C25|-|हेडफ़ोन|headphone|headphones|ஹெட்போன்|হেডফোন
+C25|-|स्पीकर|speaker|speaker|ஸ்பீக்கர்|স্পিকার
+C26|-|सीसीटीवी कैमरा|cctv camera|CCTV camera|சிசிடிவி கேமரா|সিসিটিভি ক্যামেরা
+C27|-|फ़्रिज|fridge|refrigerator|குளிர்சாதனப் பெட்டி|ফ্রিজ
+C28|-|वॉशिंग मशीन|washing machine|washing machine|சலவை இயந்திரம்|ওয়াশিং মেশিন
+C29|-|मिक्सर ग्राइंडर|mixer grinder|mixer grinder|மிக்சி|মিক্সার গ্রাইন্ডার
+C30|-|बिजली की इस्त्री|press iron|electric iron|இஸ்திரி பெட்டி|ইস্ত্রি
+C30|-|गीज़र|geyser|water heater|வாட்டர் ஹீட்டர்|গিজার
+C30|-|इलेक्ट्रिक केतली|kettle|electric kettle|மின்சார கெட்டில்|ইলেকট্রিক কেটলি
+C30|-|इंडक्शन चूल्हा|induction chulha|induction cooktop|இண்டக்ஷன் அடுப்பு|ইন্ডাকশন চুলা
+C31|-|पंखा|pankha|fan|மின்விசிறி|পাখা
+C31|-|छत का पंखा|ceiling fan|ceiling fan|சீலிங் ஃபேன்|সিলিং ফ্যান
+C32|-|लैपटॉप|laptop|laptop|மடிக்கணினி|ল্যাপটপ
+C32|-|कंप्यूटर|computer|computer|கணினி|কম্পিউটার
+C33|-|प्रिंटर|printer|printer|பிரிண்டர்|প্রিন্টার
+C34|-|टॉर्च|torch|torch|டார்ச் லைட்|টর্চ
+C35|-|बिजली का स्विच|switch board|electric switch|மின் சுவிட்ச்|সুইচ
+C35|-|प्लग सॉकेट|plug socket|plug and socket|பிளக் சாக்கெட்|প্লাগ সকেট
+C36|-|एलईडी बल्ब|led bulb|LED bulb|எல்இடி பல்பு|এলইডি বাল্ব
+C36|-|ट्यूबलाइट|tubelight|tube light|டியூப் லைட்|টিউবলাইট
+C37|-|बिजली का तार|bijli ka taar|electric wire|மின் கம்பி|বিদ্যুতের তার
+C37|-|चार्जिंग केबल|charging cable|charging cable|சார்ஜிங் கேபிள்|চার্জিং কেবল
+C38|-|डिशवॉशर|dishwasher|dishwasher|டிஷ்வாஷர்|ডিশওয়াশার

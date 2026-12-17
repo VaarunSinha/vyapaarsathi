@@ -1,0 +1,31 @@
+id,schedule,hsn,description,rate,condition_type,threshold,rate_above,source,verified,note
+C06,NIL,6912 / 6914,Earthen or clay lamps (mitti ke diye),0,,,,ClearTax gst-rates,secondary,"Nil-rated under the exemption notification, not Notification 9/2025. Confirm."
+C09,NIL,9609,"Pencils, crayons, pencil sharpeners, erasers",0,,,,ClearTax gst-rates,secondary,Nil-rated per ClearTax; confirm in the exemption notification.
+C10,NIL,4820,"Exercise books, notebooks and graph books",0,,,,ClearTax gst-rates,secondary,Nil-rated per ClearTax; confirm.
+C11,I,9503,"Toys (non-electronic), including toy cycles and dolls",5,,,,ClearTax gst-rates,secondary,Electronic toys are 18%; confirm.
+C13,II,8528,"Television sets, monitors and projectors",18,,,,GST Council FAQ (Sep 2025),secondary,"GST Council FAQ: ""all TVs and monitors will be uniformly taxed at 18%"". Confirm the S.No in Schedule II."
+C14,II,8415,Air conditioning machines (AC),18,,,,GST Council FAQ (Sep 2025),secondary,GST Council FAQ: AC and dishwashers reduced from 28% to 18%. Confirm the S.No in Schedule II.
+C15,II/III,8711,Motorcycles and scooters,18,engine_cc,350,40,ClearTax gst-rates,secondary,"18% up to 350cc, 40% above. Confirm."
+C16,III,2202,"Aerated waters and carbonated soft drinks containing added sugar or flavouring (cold drink, soda)",40,,,,ClearTax gst-rates,secondary,Confirm the S.No in Schedule III.
+C17,NIL,0401,"Fresh milk, pasteurised milk, UHT milk",0,,,,ClearTax gst-rates,secondary,Exemption notification. Confirm.
+C18,NIL,0406,Chena or paneer,0,,,,ClearTax gst-rates,secondary,"Schedule I row 8 excludes chena and paneer, which supports this."
+C19,NIL,1101 / 1006,"Loose wheat flour (atta) and rice, not pre-packaged and labelled",0,,,,ClearTax gst-rates,secondary,Pre-packaged and labelled atta and rice are 5% (Schedule I rows 48 and 51).
+C20,NIL,07,"Fresh vegetables (sabzi), fresh or chilled",0,,,,Exemption notification (assumed),unverified,Not read from any source tonight. Confirm.
+C21,II,8517,"Telephone sets, including smartphones and mobile phones",18,,,,Widely reported rate,unverified,Not read from an official line today. Confirm in Schedule II.
+C22,II,8504,"Static converters: mobile and laptop chargers, adapters, power supplies, inverters, UPS",18,,,,Widely reported rate,unverified,Not read from an official line today. Confirm in Schedule II.
+C23,II,8507,"Electric accumulators (batteries), including inverter batteries and power bank cells",18,,,,GST Council FAQ (Sep 2025),secondary,"GST Council FAQ: ""all batteries under heading 8507 will be uniformly taxed at 18%""."
+C24,II,8506,"Primary cells and batteries (dry cells, AA and AAA cells)",18,,,,ClearTax gst-rates,secondary,ClearTax: batteries (primary and storage) at 18%.
+C25,II,8518,"Microphones, loudspeakers, headphones and earphones",18,,,,ClearTax gst-rates,secondary,ClearTax names speakers and microphones at 18%; earphones assumed same heading.
+C26,II,8525,CCTV and video cameras,18,,,,ClearTax gst-rates,secondary,ClearTax: CCTV systems at 18%.
+C27,II,8418,Refrigerators and freezers,18,,,,ClearTax gst-rates,secondary,ClearTax: refrigeration at 18%.
+C28,II,8450,Household washing machines,18,,,,Widely reported rate,unverified,Not read from an official line today. Confirm.
+C29,II,8509,"Domestic electro-mechanical appliances: mixer grinders, juicers",18,,,,ClearTax gst-rates,secondary,ClearTax: household electrical appliances at 18%.
+C30,II,8516,"Electric irons, water heaters (geysers), kettles, induction cooktops, room heaters, hair dryers",18,,,,ClearTax gst-rates,secondary,ClearTax lists heaters and cookers at 18%; irons and kettles assumed same heading.
+C31,II,8414,"Fans: ceiling, table, pedestal and exhaust fans",18,,,,Widely reported rate,unverified,Not read from an official line today. Confirm.
+C32,II,8471,"Laptops, desktop computers and other data processing machines",18,,,,ClearTax gst-rates,secondary,ClearTax: data processing machinery at 18%.
+C33,II,8443,Printers and photocopiers,18,,,,Widely reported rate,unverified,Not read from an official line today. Confirm.
+C34,II,8513,Portable electric lamps: torches and rechargeable lights,18,,,,Widely reported rate,unverified,Not read from an official line today. Confirm.
+C35,II,8536,"Switches, plugs, sockets and fuses",18,,,,ClearTax gst-rates,secondary,ClearTax: switches and fuses at 18%.
+C36,II,8539,"LED bulbs, tube lights and other electric lamps",18,,,,ClearTax gst-rates,secondary,ClearTax: LEDs and lamp bulbs at 18%.
+C37,II,8544,"Insulated electric wires and cables, including charging cables",18,,,,ClearTax gst-rates,secondary,ClearTax: wires and cables at 18%.
+C38,II,8422,Dishwashers,18,,,,GST Council FAQ (Sep 2025),secondary,GST Council FAQ: dishwashers reduced from 28% to 18%.

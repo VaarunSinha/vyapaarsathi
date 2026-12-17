@@ -1,0 +1,93 @@
+{"q": "shahad ka packet", "lang": "hinglish", "gold": "S1-010"}
+{"q": "शहद", "lang": "hi", "gold": "S1-010"}
+{"q": "தேன்", "lang": "ta", "gold": "S1-010"}
+{"q": "মধু", "lang": "bn", "gold": "S1-010"}
+{"q": "desi ghee", "lang": "hinglish", "gold": "S1-007"}
+{"q": "घी", "lang": "hi", "gold": "S1-007"}
+{"q": "நெய்", "lang": "ta", "gold": "S1-007"}
+{"q": "ঘি", "lang": "bn", "gold": "S1-007"}
+{"q": "agarbatti", "lang": "hinglish", "gold": "S1-250"}
+{"q": "अगरबत्ती", "lang": "hi", "gold": "S1-250"}
+{"q": "ஊதுபத்தி", "lang": "ta", "gold": "S1-250"}
+{"q": "ধূপকাঠি", "lang": "bn", "gold": "S1-250"}
+{"q": "nahane ka sabun", "lang": "hinglish", "gold": "S1-251"}
+{"q": "साबुन", "lang": "hi", "gold": "S1-251"}
+{"q": "சோப்பு", "lang": "ta", "gold": "S1-251"}
+{"q": "সাবান", "lang": "bn", "gold": "S1-251"}
+{"q": "टूथपेस्ट", "lang": "hi", "gold": "S1-246"}
+{"q": "பற்பசை", "lang": "ta", "gold": "S1-246"}
+{"q": "dant manjan", "lang": "hinglish", "gold": "S1-247"}
+{"q": "baalon ka tel", "lang": "hinglish", "gold": "S1-245"}
+{"q": "शैम्पू", "lang": "hi", "gold": "S1-245"}
+{"q": "मोमबत्ती", "lang": "hi", "gold": "S1-253"}
+{"q": "மெழுகுவர்த்தி", "lang": "ta", "gold": "S1-253"}
+{"q": "মোমবাতি", "lang": "bn", "gold": "S1-253"}
+{"q": "namkeen bhujia packet", "lang": "hinglish", "gold": "S1-143"}
+{"q": "नमकीन", "lang": "hi", "gold": "S1-143"}
+{"q": "बिस्कुट", "lang": "hi", "gold": "S1-123"}
+{"q": "toast rusk", "lang": "hinglish", "gold": "S1-124"}
+{"q": "kulfi ice cream", "lang": "hinglish", "gold": "S1-141"}
+{"q": "सेवइयां", "lang": "hi", "gold": "S1-119"}
+{"q": "poha", "lang": "hinglish", "gold": "S1-121"}
+{"q": "মুড়ি", "lang": "bn", "gold": "S1-121"}
+{"q": "batasha mishri", "lang": "hinglish", "gold": "S1-107"}
+{"q": "गुड़", "lang": "hi", "gold": "S1-106"}
+{"q": "வெல்லம்", "lang": "ta", "gold": "S1-106"}
+{"q": "chai patti", "lang": "hinglish", "gold": "S1-034"}
+{"q": "தேயிலை", "lang": "ta", "gold": "S1-034"}
+{"q": "इलायची", "lang": "hi", "gold": "S1-040"}
+{"q": "ஏலக்காய்", "lang": "ta", "gold": "S1-040"}
+{"q": "laung", "lang": "hinglish", "gold": "S1-039"}
+{"q": "जीरा", "lang": "hi", "gold": "S1-041"}
+{"q": "haldi powder", "lang": "hinglish", "gold": "S1-042"}
+{"q": "basmati chawal 5 kg packet", "lang": "hinglish", "gold": "S1-048"}
+{"q": "गेहूं का आटा पैकेट", "lang": "hi", "gold": "S1-051"}
+{"q": "सूजी", "lang": "hi", "gold": "S1-053"}
+{"q": "अरहर दाल पैकेट", "lang": "hi", "gold": "S1-020"}
+{"q": "sarson ka tel", "lang": "hinglish", "gold": "S1-091"}
+{"q": "সরষের তেল", "lang": "bn", "gold": "S1-091"}
+{"q": "தேங்காய் எண்ணெய்", "lang": "ta", "gold": "S1-090"}
+{"q": "கடலை எண்ணெய்", "lang": "ta", "gold": "S1-085"}
+{"q": "काजू", "lang": "hi", "gold": "S1-022"}
+{"q": "முந்திரி", "lang": "ta", "gold": "S1-022"}
+{"q": "kishmish", "lang": "hinglish", "gold": "S1-028"}
+{"q": "मखाना", "lang": "hi", "gold": "S1-025"}
+{"q": "tomato ketchup", "lang": "en", "gold": "S1-139"}
+{"q": "पानी की बोतल", "lang": "hi", "gold": "S1-146"}
+{"q": "rubber band", "lang": "en", "gold": "S1-276"}
+{"q": "jute ka thaila", "lang": "hinglish", "gold": "S1-290"}
+{"q": "भगवान की मूर्ति", "lang": "hi", "gold": "S1-293"}
+{"q": "bans ki tokri", "lang": "hinglish", "gold": "S1-311"}
+{"q": "silai ka dhaga", "lang": "hinglish", "gold": "S1-332"}
+{"q": "कालीन", "lang": "hi", "gold": "S1-358", "alt_gold": ["S1-359", "S1-360", "S1-362"]}
+{"q": "gota patti zari", "lang": "hinglish", "gold": "S1-373"}
+{"q": "दवाई की गोली", "lang": "hi", "gold": "S1-226", "alt_gold": ["S1-234"]}
+{"q": "patti bandage", "lang": "hinglish", "gold": "S1-235"}
+{"q": "पतंग", "lang": "hi", "gold": "S1-323"}
+{"q": "mehndi cone", "lang": "hinglish", "gold": "S1-077"}
+{"q": "रसोई गैस सिलेंडर", "lang": "hi", "gold": "S1-208", "alt_gold": ["S1-209"]}
+{"q": "chappal 800 ki", "lang": "hinglish", "gold": "S1-392", "expect_rate": 5}
+{"q": "joote 3000 wale", "lang": "hinglish", "gold": "S1-392", "expect_rate": 18}
+{"q": "செருப்பு", "lang": "ta", "gold": "S1-392"}
+{"q": "জুতো", "lang": "bn", "gold": "S1-392"}
+{"q": "kurta 1200", "lang": "hinglish", "gold": "S1-389", "expect_rate": 5, "alt_gold": ["S1-388"]}
+{"q": "स्टील की थाली", "lang": "hi", "gold": "S1-416"}
+{"q": "pital ka lota", "lang": "hinglish", "gold": "S1-417"}
+{"q": "पीतल के दीये", "lang": "hi", "gold": "S1-420", "alt_gold": ["S1-417"], "note": "Brass diya: 8306 ornaments of base metal (S1-420) or 7418 copper household articles (S1-417). Not settled; keep it out of the demo."}
+{"q": "मिट्टी के दीये", "lang": "hi", "gold": "C06"}
+{"q": "साइकिल", "lang": "hi", "gold": "S1-456"}
+{"q": "குடை", "lang": "ta", "gold": "S1-395"}
+{"q": "pencil rubber", "lang": "hinglish", "gold": "C09"}
+{"q": "खिलौने", "lang": "hi", "gold": "C11"}
+{"q": "cement ki bori", "lang": "hinglish", "gold": "S2-009"}
+{"q": "टीवी", "lang": "hi", "gold": "C13"}
+{"q": "motorcycle 150cc", "lang": "hinglish", "gold": "C15", "expect_rate": 18}
+{"q": "bike 500cc", "lang": "hinglish", "gold": "C15", "expect_rate": 40}
+{"q": "cold drink", "lang": "en", "gold": "C16"}
+{"q": "दूध", "lang": "hi", "gold": "C17"}
+{"q": "பால்", "lang": "ta", "gold": "C17"}
+{"q": "पनीर", "lang": "hi", "gold": "C18"}
+{"q": "khula atta", "lang": "hinglish", "gold": "C19"}
+{"q": "पीतल के बर्तन", "lang": "hi", "gold": "S1-417", "note": "brass is a copper alloy, so brass utensils fall under 7418"}
+{"q": "ghar ka kiraya", "lang": "hinglish", "gold": "NONE", "note": "house rent is a service; this collection is goods only"}
+{"q": "mobile recharge", "lang": "en", "gold": "NONE", "note": "services are not in this collection"}

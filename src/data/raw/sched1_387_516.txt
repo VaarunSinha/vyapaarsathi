@@ -1,0 +1,130 @@
+387 | 60 | Knitted or crocheted fabrics [All goods]
+388 | 61 | Article of apparel and clothing accessories, knitted or crocheted, of sale value not exceeding Rs 2500 per piece
+389 | 62 | Articles of apparel and clothing accessories, not knitted or crocheted, of sale value not exceeding Rs. 2500 per piece
+390 | 63 [other than 6305 32 00, 6305 33 00, 6309] | Other made up textile articles, sets, of sale value not exceeding Rs. 2500 per piece
+391 | 6309 or 6310 | Worn clothing and other worn articles; rags
+392 | 64 | Footwear of sale value not exceeding Rs.2500 per pair
+393 | 6501 | Textile caps
+394 | 6505 | Hats (knitted/crocheted) or made up from lace or other textile fabrics
+395 | 6601 | Umbrellas and sun umbrellas (including walking-stick umbrellas, garden umbrellas and similar umbrellas)
+396 | 6602 | Whips, riding-crops and the like
+397 | 6602 00 00 | Walking-sticks including seat sticks
+398 | 6603 | Parts, trimmings and accessories of articles of heading 6601 or 6602
+399 | 6701 | Skins and other parts of birds with their feathers or down, feathers, parts of feathers, down and articles thereof (other tha...
+400 | 68 | Sand lime bricks or Stone inlay work
+401 | 6802 | Statues, statuettes, pedestals; high or low reliefs, crosses, figures of animals, bowls, vases, cups, cachou boxes, writing s...
+402 | 6909 | Pots, jars and similar articles of a kind used for the conveyance and packing of goods of ceramic
+403 | 6911 | Tableware, kitchenware, other household articles and toilet articles, of porcelain or china
+404 | 6912 | Tableware, kitchenware, other household articles and toilet articles, other than of porcelain or china
+405 | 6913 | Statues and other ornamental articles
+406 | 7001 | Cullet or other waste or scrap of glass
+407 | 7015 10 | Glasses for corrective spectacles and flint buttons
+408 | 7018 | Glass beads
+409 | 7020 | Globes for lamps and lanterns, Founts for kerosene wick lamps, Glass chimneys for lamps and lanterns
+410 | 7310 or 7326 | Mathematical boxes, geometry boxes and colour boxes
+411 | 7310, 7323, 7612, or 7615 | Milk cans made of Iron, Steel, or Aluminium
+412 | 7317 | Animal shoe nails
+413 | 7319 | Sewing needles
+414 | 7321 | Kerosene burners, kerosene stoves and wood burning stoves of iron or steel
+415 | 7321 or 8516 | Solar cookers
+416 | 7323 | Table, kitchen or other household articles of iron & steel; Utensils
+417 | 7418 | Table, kitchen or other household articles of copper; Utensils
+418 | 7419 80 30 | Brass Kerosene Pressure Stove
+419 | 7615 | Table, kitchen or other household articles of aluminium; Utensils
+420 | 8306 | Bells, gongs and the like, non-electric, of base metal; statuettes and other ornaments, of base metal; photograph, picture o...
+421 | 8401 | Fuel elements (cartridges), non-irradiated, for nuclear reactors
+422 | 8407 10 00, 8411 | Aircraft engines
+423 | 8408 | Fixed Speed Diesel Engines of power not exceeding 15HP
+424 | 8408 20 20 | Agricultural Diesel Engine of cylinder capacity exceeding 250 cc for Tractor
+425 | 8413, 8413 91 | Hand pumps and parts thereof
+426 | 8413 81 90 | Hydraulic Pumps for tractors
+427 | 8414 20 20 | Other hand pumps
+428 | 8419 12 | Solar water heater and system
+429 | 8420 | Hand operated rubber roller
+430 | 8424 | Nozzles for drip irrigation equipment or nozzles for sprinklers
+431 | 8424 | Sprinklers; drip irrigation system including laterals; mechanical sprayers
+432 | 8432 | Agricultural, horticultural or forestry machinery for soil preparation or cultivation; lawn or sports-ground rollers; Parts...
+433 | 8433 | Harvesting or threshing machinery, including straw or fodder balers; grass or hay mowers; parts thereof
+434 | 8436 | Other agricultural, horticultural, forestry, poultry-keeping or beekeeping machinery, including germination plant fitted with...
+435 | 8452 | Sewing machines, other than book-sewing machine of heading 8440; furniture, bases and covers specially designed for sewing ma...
+436 | 8479 | Composting Machines
+437 | 84, 85 or 94 | Following renewable energy devices and parts for their manufacture:- (a) Bio-gas plant; (b) Solar power-based devices; (c) So...
+438 | 8504 | Charger or charging station for Electrically operated vehicles
+439 | 8525 60 | Two-way radio (Walkie talkie) used by defence, police and paramilitary forces etc.
+440 | 87 | Fuel Cell Motor Vehicles including hydrogen vehicles based on fuel cell technology
+441 | 87 | Electrically operated vehicles, including two and three wheeled electric vehicles.
+442 | 8701 | Tractors (except road tractors for semi-trailers of engine capacity more than 1800 cc)
+443 | 8708 | Following parts of tractors namely: (a) Rear Tractor wheel rim, (b) tractor centre housing, (c) tractor housing transmission, (d) tractor support front axle
+444 | 8708 10 10 | Bumpers and parts thereof for tractors
+445 | 8708 30 00 | Brakes assembly and its parts thereof for tractors
+446 | 8708 40 00 | Gear boxes and parts thereof for tractors
+447 | 8708 50 00 | Transaxles and its parts thereof for tractors
+448 | 8708 70 00 | Road wheels and parts and accessories thereof for tractors
+449 | 8708 91 00 | (i) Radiator assembly for tractors and parts thereof (ii) Cooling system for tractor engine and parts thereof
+450 | 8708 92 00 | Silencer assembly for tractors and parts thereof
+451 | 8708 93 00 | Clutch assembly and its parts thereof for tractors
+452 | 8708 94 00 | Steering wheels and its parts thereof for tractor
+453 | 8708 99 00 | Hydraulic and its parts thereof for tractors
+454 | 8708 99 00 | Fender, Hood, Wrapper, Grill, Side Panel, Extension Plates, Fuel Tank and parts thereof for tractors.
+455 | 8710 | Tanks and other armoured fighting vehicles, motorised, whether or not fitted with weapons, and parts of such vehicles
+456 | 8712 | Bicycles and other cycles (including delivery tricycles), not motorised
+457 | 8713 | Carriages for disabled persons, whether or not motorised or otherwise mechanically propelled
+458 | 8714 | Parts and accessories of bicycles and other cycles (including delivery tricycles), not motorised, of heading 8712
+459 | 8714 20 | Parts and accessories of carriage for disabled persons
+460 | 8716 20 00 | Self-loading or self-unloading trailers for agricultural purposes
+461 | 8716 80 | Hand propelled vehicles (e.g. hand carts, rickshaws and the like); animal drawn vehicles
+462 | 88 or Any other Chapter | Scientific and technical instruments, apparatus, equipment, accessories, parts, components, spares, tools, mock ups and modules, r...
+463 | 8802 | Other aircraft (for example, helicopters, aeroplanes), other than for personal use
+464 | 8806 | Unmanned aircraft
+465 | 8807 | Parts of goods of heading 8802 or 8806
+466 | 8901 | Cruise ships, excursion boats, ferry-boats, cargo ships, barges and similar vessels for the transport of persons or goods
+467 | 8902 | Fishing vessels; factory ships and other vessels for processing or preserving fishery products
+468 | 8904 | Tugs and pusher craft
+469 | 8905 | Light-vessels, fire-floats, dredgers, floating cranes and other vessels the navigability of which is subsidiary to their main fu...
+470 | 8906 | Other vessels, including warships and lifeboats other than rowing boats
+471 | 8907 | Other floating structures (for example, rafts, tanks, coffer-dams, landing-stages, buoys and beacons)
+472 | Any chapter | Parts of goods of headings 8901, 8902, 8904, 8905, 8906, 8907
+473 | 90 | Coronary stents and coronary stent systems for use with cardiac catheters
+474 | 90 or any other Chapter | Artificial kidney
+475 | 90 or any other Chapter | Blood glucose monitoring system (Glucometer) and test strips
+476 | 90 or any other Chapter | Patent Ductus Arteriosus / Atrial Septal Defect occlusion device
+477 | 90 or any other Chapter | Parts of the following goods, namely: - (i) Crutches; (ii) Wheel chairs; (iii) Walking frames; (iv) Tricycles; (v) Braillers; and (vi) Artificial limbs
+478 | 90 or any other Chapter | Assistive devices, rehabilitation aids and other goods for disabled, specified in List 1 appended to this Schedule
+479 | 90 or 84 | Disposable sterilized dialyzer or micro barrier of artificial kidney
+480 | 9001 | Contact lenses; Spectacle lenses
+481 | 9003 | Frames and mountings for spectacles, goggles or the like, and parts thereof
+482 | 9004 | Spectacles, corrective (including goggles for correcting vision)
+483 | 9018 | Instruments and appliances used in medical, surgical, dental or veterinary sciences, including scientigraphic apparatus, other el...
+484 | 9019 | Mechano-therapy appliances; massage apparatus; psychological aptitude-testing apparatus; ozone therapy, oxygen therapy, aerosol ...
+485 | 9020 | Other breathing appliances and gas masks, excluding protective masks having neither mechanical parts nor replaceable filters
+486 | 9021 | Orthopaedic appliances, such as crutches, surgical belts, and trusses; Splints and other fracture appliances; artificial parts of...
+487 | 9022 | Apparatus based on the use of X-rays or of alpha, beta or gamma radiations, for medical, surgical, dental or veterinary uses, inc...
+488 | 9025 | Thermometers for medical, surgical, dental or veterinary usage
+489 | 9027 | Instruments and apparatus for medical, surgical, dental or veterinary uses, for physical or chemical analysis
+490 | 9403 | Furniture wholly made of bamboo, cane or rattan
+491 | 9404 | Coir products (except coir mattresses)
+492 | 9404 | Products wholly made of quilted textile materials not exceeding Rs 2500 per piece
+493 | 9404 | Cotton quilts of sale value not exceeding Rs. 2500 per piece
+494 | 9401 10 00 | Aircraft seats
+495 | 9405 | Hurricane lanterns, Kerosene lamp / pressure lantern, petromax, glass chimney, and parts thereof
+496 | 9503 | Toy balloons made of natural rubber latex
+497 | 9503 | Toys like tricycles, scooters, pedal cars etc. (including parts and accessories thereof) [other than electronic toys]
+498 | 9504 | Playing cards, chess board, carom board and other board games, like ludo, etc. (other than Video game consoles and Machines)
+499 | 9506 | Sports goods other than articles and equipment for general physical exercise
+500 | 9507 | Fishing hooks
+501 | 9507 | Fishing rods, and other line fishing tackle; fish landing nets, butterfly nets and similar nets; decoy birds (other than those of h...
+502 | 9601 | Worked ivory, bone, tortoise shell, horn, antlers, corals, mother of pearl, and other animal carving material and articles of the...
+503 | 9603 [other than 9603 10 00] | Broomsticks (other than brooms consisting of twigs or other vegetable materials bound together, with or without handles)
+504 | 9603 21 00 | Tooth brushes including dental-plate brushes
+505 | 9607 | Slide fasteners and parts thereof
+506 | 9615 | Combs, hair-slides and the like; hairpins, curling pins, curling grips, hair-curlers and the like, other than those of heading 8...
+507 | 9619 00 30, 9619 00 40, or 9619 00 90 | All goods
+508 | 9701 | Paintings, drawings and pastels, executed entirely by hand, other than drawings of heading 4906 and other than hand-painted or ha...
+509 | 9702 | Original engravings, prints and lithographs
+510 | 9703 | Original sculptures and statuary, in any material
+511 | 9704 | Postage or revenue stamps, stamp-postmarks, first-day covers, postal stationery (stamped paper), and the like, used or unused, oth...
+512 | 9705 | Collections and collectors' pieces of zoological, botanical, mineralogical, anatomical, historical, archaeological, paleontologica...
+513 | 9706 | Antiques of an age exceeding one hundred years
+514 | 9804 | All drugs or medicines including their salts and esters and diagnostic test kits and formulations intended for personal use [oth...
+515 | Any chapter | Rosaries, prayer beads or Hawan samagri
+516 | Any chapter | Biomass briquettes or solid bio fuel pellets

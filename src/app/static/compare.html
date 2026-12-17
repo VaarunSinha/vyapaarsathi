@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vyapar Saathi · व्यापार साथी</title>
+<style>
+  :root { --ink:#1b1b1b; --muted:#5f5f5f; --line:#d9d4c7; --bg:#faf7f0; --ok:#1d6b3a; --warn:#8a5a00; --bad:#9b2c2c; }
+  * { box-sizing: border-box; }
+  body { margin:0; font: 18px/1.45 system-ui, "Noto Sans Devanagari", "Noto Sans Tamil", sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width: 980px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 26px; margin: 4px 0 2px; }
+  .sub { color: var(--muted); margin: 0 0 14px; }
+  form { display:flex; gap:8px; }
+  input[type=text] { flex:1; font-size: 22px; padding: 14px; border: 2px solid var(--ink); border-radius: 12px; }
+  button { font-size: 20px; padding: 12px 18px; border-radius: 12px; border: 2px solid var(--ink); background: var(--ink); color: #fff; }
+  button.ghost { background: transparent; color: var(--ink); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin: 12px 0; }
+  .chips button { font-size: 16px; padding: 8px 12px; background:#fff; color:var(--ink); border:1px solid var(--line); }
+  .cols { display:grid; grid-template-columns: 1fr; gap: 16px; margin-top: 16px; }
+  body.demo .cols { grid-template-columns: 1fr 1fr; }
+  .kw { display:none; }
+  body.demo .kw { display:block; }
+  .card { background:#fff; border:1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .label { font-size: 14px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .rate { font-size: 56px; font-weight: 700; margin: 4px 0; }
+  .hsn { font-size: 22px; font-weight: 600; }
+  .desc { color: var(--muted); margin: 6px 0 10px; }
+  .cite { font-size: 14px; color: var(--muted); border-top:1px solid var(--line); padding-top: 8px; margin-top: 10px; }
+  .warn { color: var(--warn); font-weight: 600; margin: 8px 0; }
+  .bad { color: var(--bad); font-weight: 600; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin-top: 10px; }
+  .alts { margin-top: 12px; font-size: 15px; }
+  .alts li { margin: 4px 0; }
+  .standin { background:#fff3cd; border:1px solid #e0c36a; padding:8px 12px; border-radius:10px; margin-bottom:12px; font-size:15px; }
+  .hidden { display:none; }
+  @media (max-width: 700px) { body.demo .cols { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <div id="standin" class="standin hidden">Local test mode: this is not Param 2. Results here are only for checking the app works.</div>
+  <h1>व्यापार साथी · Vyapar Saathi</h1>
+  <p class="sub">सामान का नाम अपनी भाषा में लिखें, GST दर और HSN पाएँ। Type the item the way you say it.</p>
+
+  <form id="f">
+    <input id="q" type="text" autocomplete="off" placeholder="जैसे: पीतल के बर्तन, chappal 800 ki" aria-label="Item name">
+    <button type="submit">खोजें</button>
+  </form>
+  <div class="chips" id="chips"></div>
+  <label style="font-size:15px;color:var(--muted)"><input type="checkbox" id="demo"> Demo: show keyword search side by side</label>
+
+  <div class="cols">
+    <section class="card kw" id="kwCard">
+      <div class="label">Keyword search (how HSN search works today)</div>
+      <div id="kwBody" class="desc">—</div>
+    </section>
+    <section class="card" id="ansCard">
+      <div class="label">Vyapar Saathi (Param 2 Embedding)</div>
+      <div id="ans" class="desc">ऊपर सामान का नाम लिखें।</div>
+    </section>
+  </div>
+</main>
+<script>
+const EXAMPLES = ["पीतल के बर्तन", "chappal 800 ki", "joote 3000 wale", "தேன்", "shahad ka packet", "ghar ka kiraya"];
+const $ = s => document.querySelector(s);
+let lastQuery = "";
+
+EXAMPLES.forEach(e => { const b = document.createElement("button"); b.type = "button"; b.textContent = e;
+  b.onclick = () => { $("#q").value = e; run(e); }; $("#chips").appendChild(b); });
+$("#demo").onchange = e => document.body.classList.toggle("demo", e.target.checked);
+if (location.hash === "#demo") { $("#demo").checked = true; document.body.classList.add("demo"); }
+$("#f").onsubmit = e => { e.preventDefault(); run($("#q").value); };
+
+fetch("/api/health").then(r => r.json()).then(h => { if (h.model === "STANDIN-NOT-PARAM") $("#standin").classList.remove("hidden"); });
+
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+async function run(q, price) {
+  q = q.trim(); if (!q) return; lastQuery = q;
+  $("#ans").innerHTML = "खोज रहे हैं…";
+  const url = "/api/search?q=" + encodeURIComponent(q) + (price ? "&price=" + price : "");
+  let a;
+  try { a = await (await fetch(url)).json(); } catch (e) { a = { status: "error", message: "No connection" }; }
+  renderKw(a.keyword || []);
+  renderAns(a);
+}
+
+function renderKw(list) {
+  $("#kwBody").innerHTML = list.length
+    ? "<ol>" + list.map(r => `<li><b>${esc(r.hsn)}</b> · ${r.rate}% · ${esc(r.description.slice(0, 90))}</li>`).join("") + "</ol>"
+    : '<span class="bad">No results</span>';
+}
+
+function renderAns(a) {
+  const box = $("#ans");
+  if (a.status === "error") { box.innerHTML = `<p class="bad">Something went wrong. Try again. (${esc(a.message || "")})</p>`; return; }
+  if (a.status === "not_sure") {
+    box.innerHTML = `<p class="bad">पक्का मिलान नहीं मिला। I couldn't find a sure match.</p>
+      <p>Check with your CA, or try another name for the item.</p>` + alts(a.alternatives, "Closest lines, not confirmed:");
+    return;
+  }
+  const r = a.row;
+  let html = `<div class="hsn">HSN ${esc(r.hsn)}</div><div class="desc">${esc(r.description)}</div>`;
+  if (a.status === "ask_price") {
+    html += `<p class="warn">${esc(a.explanation)}</p><p>${esc(a.ask)}</p>
+      <form id="pf" class="row"><input id="price" type="text" inputmode="numeric" style="font-size:22px;padding:10px;width:160px;border:2px solid #1b1b1b;border-radius:10px" placeholder="₹">
+      <button>Show rate</button></form>`;
+    box.innerHTML = html + alts(a.alternatives);
+    $("#pf").onsubmit = e => { e.preventDefault(); const p = $("#price").value.replace(/[^\d.]/g, ""); if (p) run(lastQuery, p); };
+    return;
+  }
+  html = `<div class="rate">${a.rate}%</div>` + html;
+  if (a.explanation) html += `<p>${esc(a.explanation)}</p>`;
+  if (a.warning) html += `<p class="warn">${esc(a.warning)}</p>`;
+  html += `<div class="row"><button type="button" class="ghost" id="copy">Copy HSN</button><button type="button" class="ghost" id="speak">🔊 सुनें</button></div>`;
+  html += `<div class="cite">${esc(a.citation)}</div>` + alts(a.alternatives);
+  box.innerHTML = html;
+  $("#copy").onclick = () => navigator.clipboard && navigator.clipboard.writeText(r.hsn.split(",")[0].trim());
+  $("#speak").onclick = () => { const u = new SpeechSynthesisUtterance(`जी एस टी ${a.rate} प्रतिशत। एच एस एन ${r.hsn.split(",")[0]}`); u.lang = "hi-IN"; speechSynthesis.speak(u); };
+}
+
+function alts(list, title) {
+  if (!list || !list.length) return "";
+  return `<details class="alts"><summary>${title || "Other close lines"}</summary><ul>` +
+    list.map(x => `<li>${esc(x.hsn)} · ${x.rate}% · ${esc(x.description.slice(0, 80))} <small>(${x.score})</small></li>`).join("") + "</ul></details>";
+}
+</script>
+</body>
+</html>

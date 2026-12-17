@@ -1,0 +1,64 @@
+{
+ "note": "Labelled scope rules. Not official text. Plain rules checked before the embedding search: services and rent, and cars not in the schedule.",
+ "not_goods": {
+  "message": "This looks like a service or rent, not goods. This finder covers goods in the GST rate schedule only.",
+  "phrases": [
+   "kiraya",
+   "किराया",
+   "rent",
+   "rental",
+   "insurance",
+   "बीमा",
+   "haircut",
+   "salon",
+   "saloon",
+   "doctor fee",
+   "doctor ki fees",
+   "doctor fees",
+   "consultation",
+   "tuition",
+   "coaching fee",
+   "recharge",
+   "broadband bill",
+   "electricity bill",
+   "bijli bill",
+   "cab fare",
+   "taxi fare",
+   "flight ticket",
+   "train ticket",
+   "hotel booking",
+   "repair service",
+   "servicing",
+   "courier charges",
+   "delivery charges"
+  ]
+ },
+ "not_covered": {
+  "message": "Cars with petrol or diesel engines are not in this rate schedule. Only electric and fuel cell motor vehicles are listed.",
+  "words": [
+   "car",
+   "cars",
+   "motor car",
+   "motorcar"
+  ],
+  "unless": [
+   "electric",
+   "ev",
+   "battery",
+   "fuel cell",
+   "hydrogen",
+   "toy",
+   "remote",
+   "rc",
+   "charger",
+   "seat",
+   "cover",
+   "tyre",
+   "tire",
+   "parts",
+   "accessories",
+   "mat",
+   "mats"
+  ]
+ }
+}

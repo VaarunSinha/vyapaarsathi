@@ -1,0 +1,12 @@
+.env
+*.key
+__pycache__/
+*.pyc
+.DS_Store
+# built index and Param caches (rebuild with the commands in README)
+src/index/
+*.npy
+src/data/raw/notification.pdf
+src/data/raw/notification.txt
+# the HSN master list you download (keep it out of the repo unless you want it in)
+*.xlsx
