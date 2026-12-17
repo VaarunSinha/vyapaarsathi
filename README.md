@@ -1,20 +1,105 @@
-# Vyapar Saathi (व्यापार साथी)
+<div align="center">
 
-**Find the right GST rate for any item, typed the way you say it.**
+<img src="src/app/static/app/icons/icon-192.png" width="96" alt="Vyapar Saathi logo">
 
-A small shopkeeper types an item in Hindi, Hinglish, Tamil, Bengali or English ("शहद", "chappal 800 ki", "தேன்", "மধু") and gets the GST rate, the HSN code and the exact line of the official rate schedule it comes from. If the rate depends on price, it asks for the price. If the item is ambiguous ("sabun": bath soap 5% or other soap 18%?), it asks instead of guessing. "Poora bill" takes a whole messy bill and works out the GST line by line.
+# Vyapar Saathi &nbsp;·&nbsp; व्यापार साथी
+
+### Find the right GST rate for any item, typed the way you say it.
+
+Hindi · Hinglish · Tamil · Bengali · English
+
+[**Live app**](https://vyapaarsathi.useyukti.com) &nbsp;|&nbsp; [How it works](#-how-it-works) &nbsp;|&nbsp; [Run it](#-run-it-locally) &nbsp;|&nbsp; [Deploy](#-deploy-to-aws) &nbsp;|&nbsp; [Results](#-results)
+
+<br>
+
+<img src="extra/story-images/meena-1.jpg" alt="Meena, a shopkeeper, holds a jar of honey and her phone, puzzled about its GST rate." width="760">
+
+<sub>Meet Meena. She runs a kirana and chappal shop, and every bill needs an HSN code and a GST rate.</sub>
+
+</div>
+
+---
+
+## ✨ What it does
+
+A small shopkeeper types an item the way they say it, for example `शहद`, `chappal 800 ki`, `தேன்` or `মধু`. The app returns:
+
+- the **GST rate**,
+- the **HSN code**,
+- the **exact line of the official rate schedule** it comes from, with a citation to the notification.
+
+It also knows what it doesn't know:
+
+| Situation | What the app does |
+|---|---|
+| The rate depends on price (`chappal 800 ki` vs `joote 3000 wale`) | Reads the price and applies the rule: 5% here, 18% there |
+| The item is ambiguous (`sabun`: bath soap 5% or other soap 18%?) | **Asks which one** instead of guessing |
+| It is a service or rent (`ghar ka kiraya`) | Says plainly it is not in the goods schedule |
+| A whole messy bill | **Poora bill** works out the GST line by line |
 
 **Who it's for:** India's 1.51 crore GST-registered sellers, most of them small shops, who today look up rates in English-only HSN search tools, ask a CA, or guess.
 
-Built for the BharatGen Embeddathon.
+> Built for the **BharatGen Embeddathon**.
 
-## Only one AI model
+## 📱 See it
 
-The only AI model this product calls is **BharatGen's Param 2 Embedding** (`param2-embedding` on the event API). Everything else is plain, deterministic code: transliteration, rank fusion, the re-ranker, price and engine rules, the ambiguity rule and the citation.
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="extra/app-screens/screen-result.jpg" width="240" alt="Result screen: Tamil query for honey returns 5% GST"><br><b>Any language, one answer</b><br><sub>தேன் → 5%, HSN 0409, Schedule I S.No 10</sub></td>
+<td align="center"><img src="extra/app-screens/screen-sabun.jpg" width="240" alt="Which soap question screen"><br><b>Asks when unsure</b><br><sub>sabun → bath soap 5% or other soap 18%?</sub></td>
+<td align="center"><img src="extra/app-screens/screen-bill.jpg" width="240" alt="Whole bill screen"><br><b>Whole bill at once</b><br><sub>Poora bill → GST line by line</sub></td>
+</tr>
+</table>
+</div>
 
-The API key is read only from the environment variable `BHARATGEN_API_KEY` (or a repo-root `.env` file, which is gitignored). See `.env.example`. Never commit the key.
+The app is installable as a PWA on phones. Pages: `/` landing, `/app/` the app, `/compare.html` side by side with keyword search.
 
-### Every model call
+## 📖 The story
+
+<div align="center">
+<table>
+<tr>
+<td><img src="extra/story-images/meena-2.jpg" width="380" alt="Meena serving customers in her busy shop"></td>
+<td><img src="extra/story-images/meena-3.jpg" width="380" alt="Meena at night, frustrated by an error screen"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>A busy shop.</b> Hundreds of items, rates that changed in Sept 2025.</sub></td>
+<td align="center"><sub><b>The portal says no.</b> The GST portal's search only reads 0-9 and A-Z.</sub></td>
+</tr>
+<tr>
+<td><img src="extra/story-images/meena-4.jpg" width="380" alt="Meena holding an official notice, worried"></td>
+<td><img src="extra/story-images/meena-5.jpg" width="380" alt="Meena speaks into her phone and a card with the answer rises"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>A wrong guess is costly.</b> Shortfall plus interest, or a penalty.</sub></td>
+<td align="center"><sub><b>Say it your way.</b> The answer comes back with its source.</sub></td>
+</tr>
+<tr>
+<td><img src="extra/story-images/meena-6.jpg" width="380" alt="A crumpled bill turns into neat blue cards"></td>
+<td><img src="extra/story-images/meena-7.jpg" width="380" alt="Meena smiling at golden hour handing a customer a bag"></td>
+</tr>
+<tr>
+<td align="center"><sub><b>A messy bill, sorted.</b></sub></td>
+<td align="center"><sub><b>Back to selling.</b></sub></td>
+</tr>
+</table>
+</div>
+
+The full demo story and a 30-second script are in [`extra/docs/demo.md`](extra/docs/demo.md).
+
+---
+
+## 🧠 Only one AI model
+
+The only AI model this product calls is **BharatGen's Param 2 Embedding** (`param2-embedding` on the event API). Everything else is plain, deterministic code: transliteration, rank fusion, the re-ranker, price and engine rules, the ambiguity rule and the citation. No LLM, nothing made up.
+
+The API key is read only from the environment variable `BHARATGEN_API_KEY` (or a repo-root `.env` file, which is gitignored). See `.env.example`. **Never commit the key.**
+
+<details>
+<summary><b>Every model call</b> (click to expand)</summary>
+
+<br>
 
 All calls go through `src/app/param_client.py` and nothing else talks to a model.
 
@@ -29,7 +114,21 @@ All calls go through `src/app/param_client.py` and nothing else talks to a model
 
 Read-aloud on `/compare.html` uses the phone's built-in text-to-speech, which the rules allow for accessibility.
 
-## How it works
+</details>
+
+## ⚙️ How it works
+
+```mermaid
+flowchart LR
+    Q["Shopkeeper types<br/>शहद · chappal 800 ki"] --> T["Transliterate<br/>Hinglish → Devanagari<br/>(word list, no model)"]
+    T --> E["Param 2<br/>embeds the query"]
+    E --> S["Score 3 search fields<br/>+ everyday names"]
+    S --> F["Fuse rankings<br/>(reciprocal rank fusion)"]
+    F --> R["Re-rank<br/>phonetic + price rules"]
+    R --> A{"Ambiguous<br/>or out of scope?"}
+    A -- no --> OK["Rate + HSN + schedule line<br/>+ citation"]
+    A -- yes --> ASK["Ask which one,<br/>or say 'not sure'"]
+```
 
 1. **Data.** The GST rate notification (Notification 9/2025-Central Tax (Rate): all of Schedule I and Schedule II rows 1 to 269) plus a few everyday and electronics rows from secondary sources, 815 rows in all, is in `src/data/schedule.json`. Secondary rows are marked and the app says they are not yet checked.
 2. **Clean HSN data.** The GST portal's HSN master list (`HSN_SAC.xlsx`, about 21,900 rows) is cleaned by `src/scripts/clean_hsn.py` into `src/data/hsn_clean.csv`. Cleaning fixes text only: no row or code is deleted. `src/scripts/build_hsn_clean.py` embeds it into the clean HSN field.
@@ -42,67 +141,123 @@ Read-aloud on `/compare.html` uses the phone's built-in text-to-speech, which th
 9. **Scope rules (labelled).** `src/data/manual_additions.json` holds two hand-written rules: a phrase list for services and rent ("ghar ka kiraya"), and a rule for petrol or diesel cars, which are not in this rate schedule. Both answer "not sure" with a reason.
 10. **Answer.** The answer carries the rate, HSN, schedule line and a citation to the notification. When the answer is "not sure" with no choices, the page shows the server's reason.
 
-More in `extra/docs/architecture.md`.
+More in [`extra/docs/architecture.md`](extra/docs/architecture.md).
 
-## How to run
+---
+
+## 🚀 Run it locally
+
+The built search index is already in the repo (`src/index/`), so you do **not** need to rebuild it or call the API just to run the app.
 
 ```bash
+# 1. Set up
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
-export BHARATGEN_API_KEY=...                      # or copy .env.example to .env and fill it in
-python src/scripts/check_param.py --quick         # is the API reachable?
-cd src && python -m app.server                    # the built index is included, so this runs right away
+
+# 2. Add your key (only needed for queries not already cached)
+cp .env.example .env          # then put your key in BHARATGEN_API_KEY
+
+# 3. Start the app
+cd src && python -m app.server
 ```
 
-To rebuild the index from scratch (only needed if the data changes):
+Open **http://localhost:8080** (set `PORT=8081` to change it).
+
+<details>
+<summary><b>Rebuilding the index from scratch</b> (optional)</summary>
+
+<br>
 
 ```bash
+export BHARATGEN_API_KEY=...                      # or use .env
+python src/scripts/check_param.py --quick         # is the API reachable?
 python src/scripts/build_index.py                 # legal field, 815 rows
 python src/scripts/build_fields.py                # item, chapter and everyday-names fields
 python src/scripts/clean_hsn.py src/data/raw/HSN_SAC.xlsx   # writes src/data/hsn_clean.csv (already included)
 python src/scripts/build_hsn_clean.py             # clean HSN field
-cd src && python -m app.server                    # http://localhost:8080 (PORT=8081 to change)
 ```
 
-The GST portal's HSN master list (`src/data/raw/HSN_SAC.xlsx`) and the rate notification (`src/data/raw/notification.pdf` and its text, `notification.txt`) are included. `src/data/hsn_clean.csv` is built from the Excel file and is also included, so `clean_hsn.py` only needs to run again if you start from a new download.
+`HSN_SAC.xlsx` is the GST portal's HSN list (see [`extra/docs/HSN.md`](extra/docs/HSN.md)). `src/data/hsn_clean.csv` is included, so `clean_hsn.py` only needs to run again if you start from a new download.
 
-Evaluation:
+</details>
+
+## ☁️ Deploy to AWS
+
+The static pages are served by **AWS Amplify Hosting**. The search API (`src/lambda_handler.py`) runs on **AWS Lambda** behind a Function URL, with the index packaged inside it. Amplify rewrites `/api/*` to the Lambda, so the browser only talks to one domain.
+
+```mermaid
+flowchart LR
+    U["Browser<br/>vyapaarsathi.useyukti.com"] --> AMP["Amplify Hosting<br/>static pages"]
+    U -- "/api/*" --> AMP
+    AMP -- "rewrite (200)" --> LAM["Lambda Function URL<br/>Python 3.13 · numpy · index"]
+    LAM --> P["Param 2 API<br/>(only for new queries)"]
+```
+
+| Part | Where | Notes |
+|---|---|---|
+| Frontend | Amplify app `vyapaarsathi` | Files from `src/app/static`, zipped and deployed |
+| API | Lambda `vyapaarsathi-api` (arm64, 1 GB) | `BHARATGEN_API_KEY` set as an environment variable |
+| Rewrite | Amplify custom rule | `/api/<*>` → Lambda Function URL `/api/<*>` (status 200) |
+| Domain | `vyapaarsathi.useyukti.com` | Two CNAME records (certificate validation and the site) |
+
+The key lives only in the Lambda and Amplify environment variables. It is never committed.
+
+## 🧪 Evaluation
 
 ```bash
 python src/scripts/run_eval.py --hsn               # writes evaluation/results.md (config comparison)
 python src/scripts/eval_by_lang.py --out evaluation/by_language.md
-cd src && python -m unittest discover -s tests    # 7 transliteration tests
+cd src && python -m unittest discover -s tests     # 7 transliteration tests
 ```
 
-Pages: `/` landing, `/app/` the app (installable as a PWA on phones), `/compare.html` side by side with keyword search.
-
-## Results
+## 📊 Results
 
 91 in-scope test queries in 5 languages, real Param 2 run, app path (top-1 / top-3 / top-5):
 
-- **Held out: 74 / 83 / 83.** Only Hindi, Hinglish and English everyday names are indexed, so the Tamil and Bengali queries are a fair test of the names layer.
-- Full set: 84 / 89 / 89. This is inflated, because 58 of the 91 eval queries appear word for word in the everyday-names list.
-- Schedule only, without the names layer: 46% top-1, 67% top-3 (42 and 61 of 91). Keyword search: 10% top-1.
-- Answer level: 81 right, 4 wrong, 4 shown as a choice (the right line is in the list each time), 2 asking for the price, and both out-of-scope queries refused.
-- Unit tests: 7 of 7 pass. Median search latency about 0.03 s.
+| Set | Top-1 | Top-3 | Top-5 |
+|---|---|---|---|
+| **Held out** (headline number) | **74** | **83** | **83** |
+| Full set (inflated, see note) | 84 | 89 | 89 |
 
-Experiments that did not work, and the steps that led here, are in `evaluation/EXPERIMENTS.md`.
+- **Held out:** only Hindi, Hinglish and English everyday names are indexed, so the Tamil and Bengali queries are a fair test of the names layer.
+- **Why the full set is inflated:** 58 of the 91 eval queries appear word for word in the everyday-names list.
+- **Schedule only, without the names layer:** 46% top-1, 67% top-3 (42 and 61 of 91). **Keyword search: 10% top-1.**
+- **Answer level:** 81 right, 4 wrong, 4 shown as a choice (the right line is in the list each time), 2 asking for the price, and both out-of-scope queries refused.
+- **Unit tests:** 7 of 7 pass. Median search latency about 0.03 s.
 
-## Languages tested
+Experiments that did not work, and the steps that led here, are in [`evaluation/EXPERIMENTS.md`](evaluation/EXPERIMENTS.md).
+
+## 🗂️ Repo map
+
+```
+src/
+  app/            server, search engine, re-ranker, rules, static frontend
+  scripts/        index builders, HSN cleaning, evaluation
+  data/           rate schedule, clean HSN list, everyday names, raw notification
+  index/          built search index (vectors and query cache)
+  lambda_handler.py   AWS Lambda entry point
+evaluation/       test queries, results, experiments
+extra/            docs, app screens, story illustrations
+```
+
+Docs: [architecture](extra/docs/architecture.md) · [search fields](extra/docs/search-fields.md) · [HSN data](extra/docs/HSN.md) · [interface](extra/docs/interface.md) · [demo](extra/docs/demo.md) · [handoff notes](HANDOFF.md)
+
+## 🌐 Languages tested
 
 Hindi, Hinglish (Hindi in Latin letters), Tamil, Bengali, English.
 
-## Credits
-
-- Model: BharatGen Param 2 Embedding.
-- Data: Notification 9/2025-Central Tax (Rate), 17 Sep 2025; everyday and electronics rows (C06 to C38) from the GST Council FAQ, ClearTax and PIB summaries, marked as secondary; HSN master list from the GST portal.
-
-## Known gaps
+## ⚠️ Known gaps
 
 - Schedule II from row 270, Schedules III to VII and the nil-rated list are not in the data yet.
 - Electronics and the other C-rows come from secondary summaries and are not checked against the notification.
 - The Tamil and Bengali everyday names have not been checked by a native speaker.
 - "sarson ka tel" returns sunflower oil first and mustard oil second (both 5%).
 - The services and rent check and the car rule are hand-written phrase lists, labelled in `src/data/manual_additions.json`.
-- Illustrations of Meena: made for this project.
-- Design: Yukti's visual style.
+- Rates are guidance from the notification text, not legal or tax advice. Check with your CA.
+
+## 🙏 Credits
+
+- **Model:** BharatGen Param 2 Embedding.
+- **Data:** Notification 9/2025-Central Tax (Rate), 17 Sep 2025; everyday and electronics rows (C06 to C38) from the GST Council FAQ, ClearTax and PIB summaries, marked as secondary; HSN master list from the GST portal.
+- **Illustrations of Meena:** made for this project.
+- **Design:** Yukti's visual style.
